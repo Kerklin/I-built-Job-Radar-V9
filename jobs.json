@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28 20:01 UTC",
+ "updated": "2026-11-29 07:27 UTC",
  "jobs": [
   {
    "title": "Senior Manager, Transformation Project Management - FMS SaaS",
@@ -1741,6 +1741,22 @@
    "stale": false
   },
   {
+   "title": "Individual Contractor - Tour Guide",
+   "link": "https://careers.un.org/jobSearchDescription/287911?language=en",
+   "source": "UN Careers",
+   "score": 30,
+   "track": "construction",
+   "why": [
+    "contractor"
+   ],
+   "deadline": "2026-12-03",
+   "status": "OK",
+   "reason": "no blocker found in the text",
+   "snippet": "Level : CON Job ID : 287911 Job Network : Job Family : Public Information Department/Office : United Nations Office at Vienna Duty Station : VIENNA Staffing Exercise : undefined Posted Date : 11/11/2026 00:00:00 AM (New York time) Deadline : 12/03/2026 23:59:59 PM (New York time)",
+   "first_seen": "2026-11-26",
+   "stale": false
+  },
+  {
    "title": "HEAD OF RESIDENT COORDINATOR OFFICE",
    "link": "https://careers.un.org/jobSearchDescription/288695?language=en",
    "source": "UN Careers",
@@ -1770,22 +1786,6 @@
    "reason": "no blocker found in the text",
    "snippet": "Level : CON Job ID : 280317 Job Network : Job Family : Economic Affairs Department/Office : Economic and Social Commission for Asia and the Pacific Duty Station : BANGKOK Staffing Exercise : undefined Posted Date : 11/25/2026 00:00:00 AM (New York time) Deadline : 12/03/2026 23:59:59 PM (New York ti",
    "first_seen": "2026-11-25",
-   "stale": false
-  },
-  {
-   "title": "Individual Contractor - Tour Guide",
-   "link": "https://careers.un.org/jobSearchDescription/287911?language=en",
-   "source": "UN Careers",
-   "score": 30,
-   "track": "construction",
-   "why": [
-    "contractor"
-   ],
-   "deadline": "2026-12-03",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Level : CON Job ID : 287911 Job Network : Job Family : Public Information Department/Office : United Nations Office at Vienna Duty Station : VIENNA Staffing Exercise : undefined Posted Date : 11/11/2026 00:00:00 AM (New York time) Deadline : 12/03/2026 23:59:59 PM (New York time)",
-   "first_seen": "2026-11-26",
    "stale": false
   },
   {
@@ -2630,7 +2630,7 @@
    "stale": false
   },
   {
-   "title": "Closing tomorrow: Senior Project Manager (Infrastructure) UNOPS - United Nations Office for Project Services Damascus ICS 11",
+   "title": "Closing today: Senior Project Manager (Infrastructure) UNOPS - United Nations Office for Project Services Damascus ICS 11",
    "link": "https://www.impactpool.org/jobs/1249011",
    "source": "Impactpool",
    "score": 65,
@@ -2645,6 +2645,24 @@
    "reason": "deadline not found - open the vacancy",
    "snippet": "",
    "first_seen": "2026-11-19",
+   "stale": false
+  },
+  {
+   "title": "Senior Coordinator - BER (Building Extension & Renovation) Programme Interpol Lyon 3",
+   "link": "https://www.impactpool.org/jobs/1250523",
+   "source": "Impactpool",
+   "score": 65,
+   "track": "construction",
+   "why": [
+    "building",
+    "coordinator",
+    "+senior"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-11-28",
    "stale": false
   },
   {
@@ -2758,7 +2776,7 @@
    "stale": false
   },
   {
-   "title": "Closing tomorrow: Construction Management Associate Engineer UNOPS - United Nations Office for Project Services Tshikapa ICS 06",
+   "title": "Closing today: Construction Management Associate Engineer UNOPS - United Nations Office for Project Services Tshikapa ICS 06",
    "link": "https://www.impactpool.org/jobs/1249730",
    "source": "Impactpool",
    "score": 60,
@@ -2775,7 +2793,7 @@
    "stale": false
   },
   {
-   "title": "Construction Management Lead Engineer UNOPS - United Nations Office for Project Services East Jerusalem ICSC-10 - Mid level",
+   "title": "Closing tomorrow: Construction Management Lead Engineer UNOPS - United Nations Office for Project Services East Jerusalem ICSC-10 - Mid level",
    "link": "https://www.impactpool.org/jobs/1249524",
    "source": "Impactpool",
    "score": 60,
@@ -4262,23 +4280,6 @@
    "stale": false
   },
   {
-   "title": "New job: Senior Coordinator - BER Interpol Lyon 3",
-   "link": "https://www.impactpool.org/jobs/1250523",
-   "source": "Impactpool",
-   "score": 35,
-   "track": "project_management",
-   "why": [
-    "coordinator",
-    "+senior"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-11-28",
-   "stale": false
-  },
-  {
    "title": "Senior Manager, Geneva Digital Inclusion Ecosystem Building and Governance",
    "link": "https://careers.unops.org/careersmarketplace/JobDetail/Senior-Manager-Geneva-Digital-Inclusion-Ecosystem-Building-and-Governance/4984",
    "source": "UNOPS",
@@ -4504,25 +4505,6 @@
    "stale": false
   },
   {
-   "title": "Re-Advertisement: SSRRE 2027- 2028 - Deputy Representative Operations, D-1, Sudan",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/596680",
-   "source": "UNICEF",
-   "score": 35,
-   "track": "construction",
-   "why": [
-    "works",
-    "monitoring",
-    "supply",
-    "+senior"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "UNICEF works in some of the world’s toughest places, to reach the world’s most disadvantaged children. To save their lives. To defend their rights. To help them fulfil their potential. Across 190 countries and territories, we work for every child, everywhere, every day, to build a better world for e",
-   "first_seen": "2026-11-25",
-   "stale": false
-  },
-  {
    "title": "Re-advertisement - Consultancy - Roster of Foresight Support Services Consultants - UNICEF Office of Strategy and Evidence, Florence, Italy - Remote/Work from Home",
    "link": "https://careers.pageuppeople.com/671/cw/en-us/job/595051",
    "source": "UNICEF",
@@ -4542,7 +4524,7 @@
    "stale": false
   },
   {
-   "title": "Closing tomorrow: Civil Engineer UNOPS - United Nations Office for Project Services San José ICS 09",
+   "title": "Closing today: Civil Engineer UNOPS - United Nations Office for Project Services San José ICS 09",
    "link": "https://www.impactpool.org/jobs/1249726",
    "source": "Impactpool",
    "score": 30,
@@ -4590,7 +4572,7 @@
    "stale": false
   },
   {
-   "title": "Closing tomorrow: Civil Engineer UNOPS - United Nations Office for Project Services Lattakia | Damascus | Aleppo | Homs ICS 08",
+   "title": "Closing today: Civil Engineer UNOPS - United Nations Office for Project Services Lattakia | Damascus | Aleppo | Homs ICS 08",
    "link": "https://www.impactpool.org/jobs/1249727",
    "source": "Impactpool",
    "score": 30,
@@ -4606,7 +4588,7 @@
    "stale": false
   },
   {
-   "title": "Project Manager UNOPS - United Nations Office for Project Services Bangui ICSC-10 - Mid level",
+   "title": "Closing tomorrow: Project Manager UNOPS - United Nations Office for Project Services Bangui ICSC-10 - Mid level",
    "link": "https://www.impactpool.org/jobs/1250118",
    "source": "Impactpool",
    "score": 30,
@@ -4731,22 +4713,6 @@
    "reason": "deadline not found - open the vacancy",
    "snippet": "",
    "first_seen": "2026-11-16",
-   "stale": false
-  },
-  {
-   "title": "Operations Associate (Capacity Building)",
-   "link": "https://careers.unops.org/careersmarketplace/JobDetail/Operations-Associate-Capacity-Building/4843",
-   "source": "UNOPS",
-   "score": 30,
-   "track": "construction",
-   "why": [
-    "building"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-11-23",
    "stale": false
   },
   {
@@ -4974,28 +4940,6 @@
    "reason": "deadline not found - open the vacancy",
    "snippet": "Haiti Opportunité future : Postulez dès maintenant ! TITRE : Gestionnaire de Projet (Project Manager) LOCATION : Haiti (avec des déplacements dans les zones de projets) TYPE DE CONTRAT : CDD (Contrat à durée déterminée) APPEL A CANDIDATURE : Cette publication est un appel à candidature pour la const",
    "first_seen": "2026-11-09",
-   "stale": false
-  },
-  {
-   "title": "Procurement Associate, G-6, Fixed Term Position, Child Survival Centre, UNICEF Supply Division, Copenhagen, Denmark #00119056 (Open to EU citizens and valid Danish work permit holders)",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/596917",
-   "source": "UNICEF",
-   "score": 90,
-   "track": "procurement_contracts",
-   "why": [
-    "works",
-    "planning",
-    "procurement",
-    "supply",
-    "contracts",
-    "+senior",
-    "+specialist"
-   ],
-   "deadline": "",
-   "status": "INELIGIBLE",
-   "reason": "local/national post outside BiH",
-   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-11-11",
    "stale": false
   },
   {
@@ -5959,7 +5903,7 @@
    "status": "OK",
    "items": 20,
    "matches": 16,
-   "last_ok": "2026-11-28 20:01 UTC",
+   "last_ok": "2026-11-29 07:27 UTC",
    "detail": "https://reliefweb.int/jobs/rss.xml?search=construction%20OR%20engineer%20OR%20infrastructure%20OR%20rehabilitation%20OR%20shelter",
    "manual": "https://reliefweb.int/jobs"
   },
@@ -5967,55 +5911,55 @@
    "status": "OK",
    "items": 40,
    "matches": 28,
-   "last_ok": "2026-11-28 20:01 UTC",
+   "last_ok": "2026-11-29 07:27 UTC",
    "detail": "https://www.impactpool.org/search?q=construction",
    "manual": "https://www.impactpool.org/search?q=construction%20engineer"
   },
   "UNOPS": {
    "status": "OK",
    "items": 20,
-   "matches": 7,
-   "last_ok": "2026-11-28 20:01 UTC",
+   "matches": 6,
+   "last_ok": "2026-11-29 07:27 UTC",
    "detail": "https://careers.unops.org/careersmarketplace/SearchJobs/feed/?listFilterMode=1&jobRecordsPerPage=200",
    "manual": "https://careers.unops.org/"
   },
   "UN Careers": {
    "status": "OK",
-   "items": 444,
+   "items": 447,
    "matches": 48,
-   "last_ok": "2026-11-28 20:01 UTC",
+   "last_ok": "2026-11-29 07:27 UTC",
    "detail": "https://careers.un.org/jobfeed",
    "manual": "https://careers.un.org/jobopenings?language=en"
   },
   "UNICEF": {
    "status": "OK",
-   "items": 204,
-   "matches": 153,
-   "last_ok": "2026-11-28 20:01 UTC",
+   "items": 202,
+   "matches": 151,
+   "last_ok": "2026-11-29 07:27 UTC",
    "detail": "https://careers.pageuppeople.com/671/cw/en/rss",
    "manual": "https://jobs.unicef.org/en-us/listing/"
   },
   "Save the Children": {
    "status": "OK",
-   "items": 98,
+   "items": 97,
    "matches": 20,
-   "last_ok": "2026-11-28 20:01 UTC",
+   "last_ok": "2026-11-29 07:27 UTC",
    "detail": "hcri.fa.em2.oraclecloud.com",
    "manual": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs"
   },
   "IOM": {
    "status": "OK",
-   "items": 158,
+   "items": 155,
    "matches": 21,
-   "last_ok": "2026-11-28 20:01 UTC",
+   "last_ok": "2026-11-29 07:27 UTC",
    "detail": "fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com",
    "manual": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs"
   },
   "UNDP": {
    "status": "OK",
-   "items": 127,
+   "items": 121,
    "matches": 15,
-   "last_ok": "2026-11-28 20:01 UTC",
+   "last_ok": "2026-11-29 07:27 UTC",
    "detail": "estm.fa.em2.oraclecloud.com",
    "manual": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs"
   }
