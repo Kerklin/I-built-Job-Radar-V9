@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 07:27 UTC",
+ "updated": "2026-11-29 20:30 UTC",
  "jobs": [
   {
    "title": "Senior Manager, Transformation Project Management - FMS SaaS",
@@ -1121,6 +1121,25 @@
    "stale": false
   },
   {
+   "title": "Senior Renewable Energy Engineer",
+   "link": "https://careers.un.org/jobSearchDescription/289214?language=en",
+   "source": "UN Careers",
+   "score": 55,
+   "track": "construction",
+   "why": [
+    "engineer",
+    "works",
+    "supply",
+    "+senior"
+   ],
+   "deadline": "2026-12-12",
+   "status": "OK",
+   "reason": "no blocker found in the text",
+   "snippet": "Level : Job ID : 289214 Job Network : Logistics, Transportation and Supply Chain Job Family : Engineering Department/Office : United Nations Relief and Works Agency (UNRWA) Duty Station : HQ Amman Staffing Exercise : undefined Posted Date : 11/29/2026 00:00:00 AM (New York time) Deadline : 12/12/202",
+   "first_seen": "2026-11-29",
+   "stale": false
+  },
+  {
    "title": "Circular Economy Specialist - Kenya",
    "link": "https://reliefweb.int/job/4240333/circular-economy-specialist-kenya",
    "source": "ReliefWeb",
@@ -1139,24 +1158,6 @@
    "reason": "no blocker found in the text",
    "snippet": "Organization: CESVI Closing date: 18 Dec 2026 Work Context CESVI is an Italian humanitarian and development organisation with a regional coordination office in Nairobi. In Kenya, CESVI combines emergency response and long-term development to strengthen community resilience. Its sectoral approach cov",
    "first_seen": "2026-11-27",
-   "stale": false
-  },
-  {
-   "title": "Research, Evaluation, Learning and Business Insight (REL&BI) Coordinator - (National candidate only)",
-   "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/15971/",
-   "source": "Save the Children",
-   "score": 50,
-   "track": "project_management",
-   "why": [
-    "coordinator",
-    "implementation",
-    "planning"
-   ],
-   "deadline": "2026-11-29",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Cambodia Role Purpose The Research, Evaluation, Learning and Business Insight (REL&BI) Coordinator leads the design, implementation, analysis and quality assurance of social research and evaluations across Save the Children Cambodia. The role generates credible evidence through quantitative, qualita",
-   "first_seen": "2026-11-16",
    "stale": false
   },
   {
@@ -2648,24 +2649,6 @@
    "stale": false
   },
   {
-   "title": "Senior Coordinator - BER (Building Extension & Renovation) Programme Interpol Lyon 3",
-   "link": "https://www.impactpool.org/jobs/1250523",
-   "source": "Impactpool",
-   "score": 65,
-   "track": "construction",
-   "why": [
-    "building",
-    "coordinator",
-    "+senior"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-11-28",
-   "stale": false
-  },
-  {
    "title": "Social & Behavior Change Specialist (P-3), TA, #139110, (364 days), Gaza, Palestine, MENA",
    "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597255",
    "source": "UNICEF",
@@ -2754,28 +2737,6 @@
    "stale": false
   },
   {
-   "title": "Programme Officer (Durable Solutions), NO-2, Temporary Position, Kabul, Afghanistan, #00139135, 364 days",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597068",
-   "source": "UNICEF",
-   "score": 65,
-   "track": "project_management",
-   "why": [
-    "building",
-    "works",
-    "coordinator",
-    "implementation",
-    "monitoring",
-    "planning",
-    "+senior"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-11-18",
-   "stale": false
-  },
-  {
    "title": "Closing today: Construction Management Associate Engineer UNOPS - United Nations Office for Project Services Tshikapa ICS 06",
    "link": "https://www.impactpool.org/jobs/1249730",
    "source": "Impactpool",
@@ -2861,7 +2822,7 @@
    "stale": false
   },
   {
-   "title": "Shelter Project Engineer CTG - Committed To Good Kunduz | Badghis Mid - Mid level",
+   "title": "Shelter Project Engineer CTG - Committed To Good Badghis | Kunduz Mid - Mid level",
    "link": "https://www.impactpool.org/jobs/1249343",
    "source": "Impactpool",
    "score": 60,
@@ -3600,25 +3561,6 @@
     "+remote",
     "+p-4",
     "+senior"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-11-17",
-   "stale": false
-  },
-  {
-   "title": "New Consultancy-Health Nutrition Development Monitoring Framework, 4months, remote, Ulaanbaatar, Mongolia",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597018",
-   "source": "UNICEF",
-   "score": 50,
-   "track": "project_management",
-   "why": [
-    "works",
-    "monitoring",
-    "+remote",
-    "+specialist"
    ],
    "deadline": "",
    "status": "CHECK",
@@ -5472,26 +5414,6 @@
    "stale": false
   },
   {
-   "title": "Programme Associate, G-6, TA, #00139151 Ha Noi - Viet Nam, APR, 5 months (for Vietnamese Nationality)",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597071",
-   "source": "UNICEF",
-   "score": 50,
-   "track": "project_management",
-   "why": [
-    "works",
-    "implementation",
-    "monitoring",
-    "planning",
-    "supply"
-   ],
-   "deadline": "",
-   "status": "INELIGIBLE",
-   "reason": "local/national post outside BiH",
-   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-11-18",
-   "stale": false
-  },
-  {
    "title": "Senior MEAL Associate",
    "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24068/",
    "source": "IOM",
@@ -5767,6 +5689,22 @@
    "stale": false
   },
   {
+   "title": "SUPPLY ASSISTANT",
+   "link": "https://careers.un.org/jobSearchDescription/289344?language=en",
+   "source": "UN Careers",
+   "score": 30,
+   "track": "procurement_contracts",
+   "why": [
+    "supply"
+   ],
+   "deadline": "2026-12-05",
+   "status": "INELIGIBLE",
+   "reason": "local/national post outside BiH",
+   "snippet": "Level : G-3 Job ID : 289344 Job Network : Logistics, Transportation and Supply Chain Job Family : Logistics and Supply Chain Department/Office : United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) Duty Station : ABYEI Staffing Exercise : undefined Posted Date : 1",
+   "first_seen": "2026-11-29",
+   "stale": false
+  },
+  {
    "title": "National Consultant for the delivery of training workshops on Alternative Low-GWP Substances and Energy Efficiency in the RAC Sector for El Salvador",
    "link": "https://careers.un.org/jobSearchDescription/288062?language=en",
    "source": "UN Careers",
@@ -5903,15 +5841,15 @@
    "status": "OK",
    "items": 20,
    "matches": 16,
-   "last_ok": "2026-11-29 07:27 UTC",
+   "last_ok": "2026-11-29 20:30 UTC",
    "detail": "https://reliefweb.int/jobs/rss.xml?search=construction%20OR%20engineer%20OR%20infrastructure%20OR%20rehabilitation%20OR%20shelter",
    "manual": "https://reliefweb.int/jobs"
   },
   "Impactpool": {
    "status": "OK",
    "items": 40,
-   "matches": 28,
-   "last_ok": "2026-11-29 07:27 UTC",
+   "matches": 27,
+   "last_ok": "2026-11-29 20:30 UTC",
    "detail": "https://www.impactpool.org/search?q=construction",
    "manual": "https://www.impactpool.org/search?q=construction%20engineer"
   },
@@ -5919,31 +5857,31 @@
    "status": "OK",
    "items": 20,
    "matches": 6,
-   "last_ok": "2026-11-29 07:27 UTC",
+   "last_ok": "2026-11-29 20:30 UTC",
    "detail": "https://careers.unops.org/careersmarketplace/SearchJobs/feed/?listFilterMode=1&jobRecordsPerPage=200",
    "manual": "https://careers.unops.org/"
   },
   "UN Careers": {
    "status": "OK",
-   "items": 447,
-   "matches": 48,
-   "last_ok": "2026-11-29 07:27 UTC",
+   "items": 452,
+   "matches": 50,
+   "last_ok": "2026-11-29 20:30 UTC",
    "detail": "https://careers.un.org/jobfeed",
    "manual": "https://careers.un.org/jobopenings?language=en"
   },
   "UNICEF": {
    "status": "OK",
-   "items": 202,
-   "matches": 151,
-   "last_ok": "2026-11-29 07:27 UTC",
+   "items": 198,
+   "matches": 148,
+   "last_ok": "2026-11-29 20:30 UTC",
    "detail": "https://careers.pageuppeople.com/671/cw/en/rss",
    "manual": "https://jobs.unicef.org/en-us/listing/"
   },
   "Save the Children": {
    "status": "OK",
-   "items": 97,
-   "matches": 20,
-   "last_ok": "2026-11-29 07:27 UTC",
+   "items": 94,
+   "matches": 19,
+   "last_ok": "2026-11-29 20:30 UTC",
    "detail": "hcri.fa.em2.oraclecloud.com",
    "manual": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs"
   },
@@ -5951,7 +5889,7 @@
    "status": "OK",
    "items": 155,
    "matches": 21,
-   "last_ok": "2026-11-29 07:27 UTC",
+   "last_ok": "2026-11-29 20:30 UTC",
    "detail": "fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com",
    "manual": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs"
   },
@@ -5959,7 +5897,7 @@
    "status": "OK",
    "items": 121,
    "matches": 15,
-   "last_ok": "2026-11-29 07:27 UTC",
+   "last_ok": "2026-11-29 20:30 UTC",
    "detail": "estm.fa.em2.oraclecloud.com",
    "manual": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs"
   }
