@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 07:45 UTC",
+ "updated": "2026-12-05 20:29 UTC",
  "jobs": [
   {
    "title": "Senior Lead, DWH & BI Architect",
@@ -748,6 +748,26 @@
    "reason": "no blocker found in the text",
    "snippet": "Cotabato City, Philippines (the) Introduction Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration fo",
    "first_seen": "2026-11-26",
+   "stale": false
+  },
+  {
+   "title": "Child Protection in Emergency Coordinator",
+   "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18362/",
+   "source": "Save the Children",
+   "score": 70,
+   "track": "project_management",
+   "why": [
+    "shelter",
+    "coordinator",
+    "implementation",
+    "monitoring",
+    "planning"
+   ],
+   "deadline": "2026-12-11",
+   "status": "OK",
+   "reason": "no blocker found in the text",
+   "snippet": "Kenya Child Protection in Emergency Coordinator (1 position) TEAM/PROGRAMME: Child Protection programme LOCATION: Moyale GRADE: 3 POST TYPE: National (4 months with extension subject to availability of funds) Child Safeguarding: Level 3 - the responsibilities of the post may require the post holder ",
+   "first_seen": "2026-12-05",
    "stale": false
   },
   {
@@ -2530,7 +2550,7 @@
    "stale": false
   },
   {
-   "title": "New job: Lead Structural Engineer UNOPS - United Nations Office for Project Services Remote | Home Based - May require travel ICSC-10 - Mid level",
+   "title": "Lead Structural Engineer UNOPS - United Nations Office for Project Services Remote | Home Based - May require travel ICSC-10 - Mid level",
    "link": "https://www.impactpool.org/jobs/1251609",
    "source": "Impactpool",
    "score": 65,
@@ -2834,7 +2854,7 @@
    "stale": false
   },
   {
-   "title": "New job: Project Manager (Infrastructure) UNOPS - United Nations Office for Project Services Kyiv ICSC-10 - Mid level",
+   "title": "Project Manager (Infrastructure) UNOPS - United Nations Office for Project Services Kyiv ICSC-10 - Mid level",
    "link": "https://www.impactpool.org/jobs/1251612",
    "source": "Impactpool",
    "score": 60,
@@ -4190,26 +4210,6 @@
    "reason": "deadline not found - open the vacancy",
    "snippet": "Contract Duration – 8 months Working arrangement: Indicate whether Home Based or Office Based UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed",
    "first_seen": "2026-11-30",
-   "stale": false
-  },
-  {
-   "title": "Senior Climate Policy Consultant, UNICEF Global Programme Division (GPD) – Climate Resilience for Children, Bangkok, Thailand, 11.5 months (remote) #597261",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597261",
-   "source": "UNICEF",
-   "score": 40,
-   "track": "construction",
-   "why": [
-    "building",
-    "works",
-    "planning",
-    "+remote",
-    "+senior"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-11-28",
    "stale": false
   },
   {
@@ -5731,26 +5731,6 @@
    "stale": false
   },
   {
-   "title": "Finance Assistant (G5), TA (364 days), #139084, Ha Noi, Viet Nam - APR (For Vietnamese Nationals)",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597063",
-   "source": "UNICEF",
-   "score": 45,
-   "track": "project_management",
-   "why": [
-    "works",
-    "implementation",
-    "monitoring",
-    "maintenance",
-    "+senior"
-   ],
-   "deadline": "",
-   "status": "INELIGIBLE",
-   "reason": "local/national post outside BiH",
-   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-11-18",
-   "stale": false
-  },
-  {
    "title": "National Consultant for Social Protection Capacity Strengthening - Nairobi, Kenya (office based) 11 months #596838",
    "link": "https://careers.pageuppeople.com/671/cw/en-us/job/596838",
    "source": "UNICEF",
@@ -6159,7 +6139,7 @@
    "status": "OK",
    "items": 20,
    "matches": 17,
-   "last_ok": "2026-12-05 07:45 UTC",
+   "last_ok": "2026-12-05 20:29 UTC",
    "detail": "https://reliefweb.int/jobs/rss.xml?search=construction%20OR%20engineer%20OR%20infrastructure%20OR%20rehabilitation%20OR%20shelter",
    "manual": "https://reliefweb.int/jobs"
   },
@@ -6167,7 +6147,7 @@
    "status": "OK",
    "items": 40,
    "matches": 30,
-   "last_ok": "2026-12-05 07:45 UTC",
+   "last_ok": "2026-12-05 20:29 UTC",
    "detail": "https://www.impactpool.org/search?q=construction",
    "manual": "https://www.impactpool.org/search?q=construction%20engineer"
   },
@@ -6175,31 +6155,31 @@
    "status": "OK",
    "items": 20,
    "matches": 8,
-   "last_ok": "2026-12-05 07:45 UTC",
+   "last_ok": "2026-12-05 20:29 UTC",
    "detail": "https://careers.unops.org/careersmarketplace/SearchJobs/feed/?listFilterMode=1&jobRecordsPerPage=200",
    "manual": "https://careers.unops.org/"
+  },
+  "UNICEF": {
+   "status": "OK",
+   "items": 211,
+   "matches": 160,
+   "last_ok": "2026-12-05 20:29 UTC",
+   "detail": "https://careers.pageuppeople.com/671/cw/en/rss",
+   "manual": "https://jobs.unicef.org/en-us/listing/"
   },
   "UN Careers": {
    "status": "OK",
    "items": 454,
    "matches": 48,
-   "last_ok": "2026-12-05 07:45 UTC",
+   "last_ok": "2026-12-05 20:29 UTC",
    "detail": "https://careers.un.org/jobfeed",
    "manual": "https://careers.un.org/jobopenings?language=en"
   },
-  "UNICEF": {
-   "status": "OK",
-   "items": 213,
-   "matches": 162,
-   "last_ok": "2026-12-05 07:45 UTC",
-   "detail": "https://careers.pageuppeople.com/671/cw/en/rss",
-   "manual": "https://jobs.unicef.org/en-us/listing/"
-  },
   "Save the Children": {
    "status": "OK",
-   "items": 78,
-   "matches": 18,
-   "last_ok": "2026-12-05 07:45 UTC",
+   "items": 79,
+   "matches": 19,
+   "last_ok": "2026-12-05 20:29 UTC",
    "detail": "hcri.fa.em2.oraclecloud.com",
    "manual": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs"
   },
@@ -6207,15 +6187,15 @@
    "status": "OK",
    "items": 171,
    "matches": 22,
-   "last_ok": "2026-12-05 07:45 UTC",
+   "last_ok": "2026-12-05 20:29 UTC",
    "detail": "fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com",
    "manual": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs"
   },
   "UNDP": {
    "status": "OK",
-   "items": 106,
+   "items": 105,
    "matches": 15,
-   "last_ok": "2026-12-05 07:45 UTC",
+   "last_ok": "2026-12-05 20:29 UTC",
    "detail": "estm.fa.em2.oraclecloud.com",
    "manual": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs"
   }
