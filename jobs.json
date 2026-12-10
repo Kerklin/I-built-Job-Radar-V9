@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 11:22 UTC",
+ "updated": "2026-12-10 03:00 UTC",
  "jobs": [
   {
    "title": "Senior Lead, DWH & BI Architect",
@@ -186,6 +186,29 @@
    "stale": false
   },
   {
+   "title": "Supply Chain Specialist",
+   "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18406/",
+   "source": "Save the Children",
+   "score": 85,
+   "track": "project_management",
+   "why": [
+    "building",
+    "implementation",
+    "monitoring",
+    "planning",
+    "supply",
+    "procurement",
+    "maintenance",
+    "+specialist"
+   ],
+   "deadline": "2026-12-17",
+   "status": "OK",
+   "reason": "no blocker found in the text",
+   "snippet": "Uganda Supply Chain Specialist Country/Region: Uganda Country Office Location: Kampala Organization: Save the Children International Join us to lead sustainable change for children: Be part of a GLOBAL and DIVERSE community Get EXPOSURE in many different contexts Test and scale up INNOVATIVE SOLUTIO",
+   "first_seen": "2026-12-10",
+   "stale": false
+  },
+  {
    "title": "Project Manager - EF Aswan",
    "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/17323/",
    "source": "Save the Children",
@@ -231,56 +254,10 @@
    "stale": false
   },
   {
-   "title": "Field Operations Manager",
-   "link": "https://reliefweb.int/job/4241721/field-operations-manager",
-   "source": "ReliefWeb",
+   "title": "Projects Coordinator",
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38275/",
+   "source": "UNDP",
    "score": 85,
-   "track": "construction",
-   "why": [
-    "construction",
-    "contractor",
-    "infrastructure",
-    "rehabilitation",
-    "works",
-    "conservation",
-    "monitoring",
-    "planning"
-   ],
-   "deadline": "2027-01-07",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Country: Gabon Organization: Wildlife Conservation Society Closing date: 7 Jan 2027 Location: Loango or Lopé National Park, Gabon, with regular travel between both parks Reports to: Protected Areas Lead, under the overall supervision of the Technical Director Position type: Full-time; one shared pos",
-   "first_seen": "2026-12-08",
-   "stale": false
-  },
-  {
-   "title": "Procurement Specialist",
-   "link": "https://reliefweb.int/job/4241630/procurement-specialist",
-   "source": "ReliefWeb",
-   "score": 85,
-   "track": "project_management",
-   "why": [
-    "construction",
-    "works",
-    "implementation",
-    "monitoring",
-    "planning",
-    "procurement",
-    "supply",
-    "+specialist"
-   ],
-   "deadline": "2027-01-07",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Country: Syrian Arab Republic Organization: Mines Advisory Group Closing date: 7 Jan 2027 Procurement Specialist, Syria The starting salary package for this position is £48,904 GBP, including all allowances. This is a fixed-term role for 12 months. This post has unaccompanied status. About MAG: MAG ",
-   "first_seen": "2026-12-08",
-   "stale": false
-  },
-  {
-   "title": "Program Coordinator for Post Earthquake Recovery in NTT",
-   "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18282/",
-   "source": "Save the Children",
-   "score": 80,
    "track": "project_management",
    "why": [
     "building",
@@ -288,13 +265,83 @@
     "coordinator",
     "implementation",
     "monitoring",
-    "procurement"
+    "planning",
+    "project coordinator",
+    "contracts"
    ],
-   "deadline": "2026-12-09",
+   "deadline": "2026-12-24",
    "status": "OK",
    "reason": "no blocker found in the text",
-   "snippet": "Indonesia TITLE: Program Coordinator for Post-Earthquake Recovery in NTT Child Safeguarding Level 3 the responsibilities of the post may require the post holder to have regular contact with or access to children or young people. ROLE PURPOSE As Yayasan Save the Children Indonesia accepts new project",
-   "first_seen": "2026-11-25",
+   "snippet": "Astana, Kazakhstan Tiered Approach In line with the commitment to safeguard capacity and support personnel already in the Organization, a majority of UNDP UNCDF/UNV vacancies are advertised using a tiered application process whereby: Tier 0 : UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-",
+   "first_seen": "2026-12-10",
+   "stale": false
+  },
+  {
+   "title": "Project Coordinator [Open to internal and external applicants]",
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38520/",
+   "source": "UNDP",
+   "score": 85,
+   "track": "project_management",
+   "why": [
+    "building",
+    "project coordinator",
+    "implementation",
+    "monitoring",
+    "project management",
+    "contracts",
+    "+specialist"
+   ],
+   "deadline": "2026-12-24",
+   "status": "OK",
+   "reason": "no blocker found in the text",
+   "snippet": "Paramaribo, Suriname Tiered Approach In line with the commitment to safeguard capacity and support personnel already in the Organization, a majority of UNDP UNCDF/UNV vacancies are advertised using a tiered application process whereby: Tier 0 : UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixe",
+   "first_seen": "2026-12-10",
+   "stale": false
+  },
+  {
+   "title": "Site manager - loango national park",
+   "link": "https://reliefweb.int/job/4241907/site-manager-loango-national-park",
+   "source": "ReliefWeb",
+   "score": 85,
+   "track": "construction",
+   "why": [
+    "building",
+    "infrastructure",
+    "works",
+    "conservation",
+    "monitoring",
+    "planning",
+    "contracts",
+    "procurement"
+   ],
+   "deadline": "2027-01-07",
+   "status": "OK",
+   "reason": "no blocker found in the text",
+   "snippet": "Country: Gabon Organization: Wildlife Conservation Society Closing date: 7 Jan 2027 Location : Loango National Park, Gabon Reports to: Protected Areas Lead, under the overall supervision of the Technical Director Overseen by: Project Coordination Committee Position type: Full-time Background WCS’s w",
+   "first_seen": "2026-12-10",
+   "stale": false
+  },
+  {
+   "title": "Site Manager- Lope National Park",
+   "link": "https://reliefweb.int/job/4241895/site-manager-lope-national-park",
+   "source": "ReliefWeb",
+   "score": 85,
+   "track": "construction",
+   "why": [
+    "building",
+    "infrastructure",
+    "works",
+    "conservation",
+    "implementation",
+    "monitoring",
+    "planning",
+    "contracts"
+   ],
+   "deadline": "2027-01-07",
+   "status": "OK",
+   "reason": "no blocker found in the text",
+   "snippet": "Country: Gabon Organization: Wildlife Conservation Society Closing date: 7 Jan 2027 Location: Lopé National Park, Gabon [duty station to be confirmed] Reports to: Protected Areas Lead, under the overall supervision of the Technical Director Overseen by: Project Coordination Committee Position type: ",
+   "first_seen": "2026-12-10",
    "stale": false
   },
   {
@@ -473,24 +520,26 @@
    "stale": false
   },
   {
-   "title": "Consultancy for Strengthening Procurement Capacity, Guidelines and Operational Procedures",
-   "link": "https://reliefweb.int/job/4241742/consultancy-strengthening-procurement-capacity-guidelines-and-operational-procedures",
+   "title": "Shelter and Social Infrastructure Consultant (Field Engineering)",
+   "link": "https://reliefweb.int/job/4242063/shelter-and-social-infrastructure-consultant-field-engineering",
    "source": "ReliefWeb",
    "score": 80,
-   "track": "procurement_contracts",
+   "track": "construction",
    "why": [
+    "infrastructure",
+    "shelter",
     "construction",
+    "quality control",
+    "rehabilitation",
     "works",
     "implementation",
-    "procurement",
-    "supply",
-    "facilities"
+    "monitoring"
    ],
    "deadline": "2026-12-20",
    "status": "OK",
    "reason": "no blocker found in the text",
-   "snippet": "Country: Ukraine Organization: Arbeiter-Samariter-Bund Deutschland e.V. Closing date: 20 Dec 2026 1. Background Arbeiter-Samariter-Bund (ASB) is a German non-governmental organization with more than 300 branches across Germany, responding to emergencies and supporting development efforts worldwide. ",
-   "first_seen": "2026-12-08",
+   "snippet": "Country: Philippines Organization: International Organization for Migration Closing date: 20 Dec 2026 Position Title : Shelter and Social Infrastructure Consultant (Field Engineering) Duty Station : IOM Philippines Country Office (Marawi) Classification: Consultant Type of Appointment: Consultancy E",
+   "first_seen": "2026-12-10",
    "stale": false
   },
   {
@@ -727,6 +776,46 @@
    "stale": false
   },
   {
+   "title": "Project Manager, UZHF (Re-advertisement)",
+   "link": "https://reliefweb.int/job/4241950/project-manager-uzhf-re-advertisement",
+   "source": "ReliefWeb",
+   "score": 70,
+   "track": "project_management",
+   "why": [
+    "building",
+    "project manager",
+    "implementation",
+    "planning",
+    "project management"
+   ],
+   "deadline": "2026-12-21",
+   "status": "OK",
+   "reason": "no blocker found in the text",
+   "snippet": "Country: Egypt Organization: Plan International Closing date: 21 Dec 2026 THE ORGANISATION Plan International is an independent development and humanitarian organisation/charity/non-profit that advances children’s rights and equality for girls. We believe in the power and potential of every child bu",
+   "first_seen": "2026-12-10",
+   "stale": false
+  },
+  {
+   "title": "Group Savings and Loans, Business Planning and Income-Generating Activity Support Consultancy under the GROW Project, West Pokot County",
+   "link": "https://reliefweb.int/job/4241909/group-savings-and-loans-business-planning-and-income-generating-activity-support-consultancy-under-grow-project-west-pokot-county",
+   "source": "ReliefWeb",
+   "score": 70,
+   "track": "project_management",
+   "why": [
+    "planning",
+    "coordinator",
+    "implementation",
+    "monitoring",
+    "project manager"
+   ],
+   "deadline": "2026-12-29",
+   "status": "OK",
+   "reason": "no blocker found in the text",
+   "snippet": "Country: Kenya Organization: European Committee for Agricultural Training Closing date: 29 Dec 2026 The full Request for Proposals (RFP) document is available at the following link: https://drive.google.com/drive/u/1/folders/1Hirf1Wp1ivR_824T8sbhpIZtKstoZsbB The Organisation CEFA (the European Commi",
+   "first_seen": "2026-12-10",
+   "stale": false
+  },
+  {
    "title": "LOGISTICS OFFICER, Supply Chain Planning",
    "link": "https://careers.un.org/jobSearchDescription/287343?language=en",
    "source": "UN Careers",
@@ -805,25 +894,21 @@
    "stale": false
   },
   {
-   "title": "Operations Specialist",
-   "link": "https://reliefweb.int/job/4239808/operations-specialist",
+   "title": "Oficial WASI (WASH, Shelter & Infrastructure) - La Guaira",
+   "link": "https://reliefweb.int/job/4242014/oficial-wasi-wash-shelter-infrastructure-la-guaira",
    "source": "ReliefWeb",
    "score": 65,
    "track": "construction",
    "why": [
-    "building",
     "infrastructure",
-    "implementation",
-    "planning",
-    "supply",
-    "facilities management",
+    "shelter",
     "+specialist"
    ],
-   "deadline": "2027-01-31",
+   "deadline": "2026-12-20",
    "status": "OK",
    "reason": "no blocker found in the text",
-   "snippet": "Country: United States of America Organization: International Rescue Committee Closing date: 31 Jan 2027 Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates with existing work authorization in the location where the position is advertised. This po",
-   "first_seen": "2026-12-08",
+   "snippet": "Country: Venezuela (Bolivarian Republic of) Organization: Danish Refugee Council Closing date: 20 Dec 2026 El Consejo Dánes para refugiados es una de las ONG humanitarias líderes en el mundo, que trabaja en más de 40 países para brindar asistencia y protección adecuadas a refugiados, solicitantes de",
+   "first_seen": "2026-12-10",
    "stale": false
   },
   {
@@ -960,6 +1045,23 @@
    "stale": false
   },
   {
+   "title": "National Coordinator for Tracking of Disaster Losses and Damages in Critical Infrastructure sectors",
+   "link": "https://careers.un.org/jobSearchDescription/290067?language=en",
+   "source": "UN Careers",
+   "score": 60,
+   "track": "construction",
+   "why": [
+    "infrastructure",
+    "coordinator"
+   ],
+   "deadline": "2026-12-18",
+   "status": "OK",
+   "reason": "no blocker found in the text",
+   "snippet": "Level : CON Job ID : 290067 Job Network : Job Family : Programme Management Department/Office : United Nations Office for Disaster Risk Reduction Duty Station : SUVA Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/09/2026 00:00:00 AM (New York time) Deadline : 12/18/2026",
+   "first_seen": "2026-12-10",
+   "stale": false
+  },
+  {
    "title": "Monitoring, Evaluation, Accountability and Learning (MEAL) Assistant - Bama",
    "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18394/",
    "source": "Save the Children",
@@ -975,27 +1077,6 @@
    "status": "OK",
    "reason": "no blocker found in the text",
    "snippet": "Nigeria JOB TITLE: Community Based Monitoring, Evaluation, Accountability and Learning (MEAL) Assistant WORK UNIT: Program Development Impact & Influence - MEAL LOCATION: Bama LGA, Borno State GRADE: 5 POST TYPE: National CHILD SAFEGUARDING: Level 3- The responsibilities of the post may require the ",
-   "first_seen": "2026-12-08",
-   "stale": false
-  },
-  {
-   "title": "WASH Technical Lead for Ukraine",
-   "link": "https://reliefweb.int/job/4241749/wash-technical-lead-ukraine",
-   "source": "ReliefWeb",
-   "score": 60,
-   "track": "construction",
-   "why": [
-    "infrastructure",
-    "reconstruction",
-    "rehabilitation",
-    "shelter",
-    "implementation",
-    "planning"
-   ],
-   "deadline": "2026-12-31",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Country: Ukraine Organization: People in Need Closing date: 31 Dec 2026 Contract Length: 1 year Country Programme: Ukraine Based: Kyiv (with regular travels to areas where WASH programmes are being implemented) Starting date: ASAP Line Manager: Head of Programme Quality and Development People in Nee",
    "first_seen": "2026-12-08",
    "stale": false
   },
@@ -1134,6 +1215,24 @@
    "reason": "no blocker found in the text",
    "snippet": "Tanzania, United Republic of ROLE PURPOSE: Save the Children Tanzania, with funding from the Hilton Foundation, is implementing a three year project to strengthen ECD delivery institutions and health systems in Zanzibar, ensuring children aged 0–3 years and their caregivers access quality nurturing ",
    "first_seen": "2026-12-08",
+   "stale": false
+  },
+  {
+   "title": "Project Manager – AICED",
+   "link": "https://reliefweb.int/job/4241955/project-manager-aiced",
+   "source": "ReliefWeb",
+   "score": 50,
+   "track": "project_management",
+   "why": [
+    "project manager",
+    "planning",
+    "project management"
+   ],
+   "deadline": "2026-12-23",
+   "status": "OK",
+   "reason": "no blocker found in the text",
+   "snippet": "Country: Egypt Organization: Plan International Closing date: 23 Dec 2026 THE ORGANISATION Plan International is an independent development and humanitarian organisation/charity/non-profit that advances children’s rights and equality for girls. We believe in the power and potential of every child bu",
+   "first_seen": "2026-12-10",
    "stale": false
   },
   {
@@ -1303,23 +1402,6 @@
    "status": "OK",
    "reason": "no blocker found in the text",
    "snippet": "Durban, South Africa Introduction Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration for the benefi",
-   "first_seen": "2026-12-04",
-   "stale": false
-  },
-  {
-   "title": "COORDINATOR, PROGRAMME MANAGEMENT",
-   "link": "https://careers.un.org/jobSearchDescription/289605?language=en",
-   "source": "UN Careers",
-   "score": 40,
-   "track": "project_management",
-   "why": [
-    "coordinator",
-    "+p-3"
-   ],
-   "deadline": "2026-12-09",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Level : P-3 Job ID : 289605 Job Network : Economic, Social and Development Job Family : Programme Management Department/Office : United Nations Office at Geneva Duty Station : GENEVA Staffing Exercise : undefined Recruitment Type : Temporary Opportunities Posted Date : 12/03/2026 00:00:00 AM (New Yo",
    "first_seen": "2026-12-04",
    "stale": false
   },
@@ -1579,40 +1661,6 @@
    "stale": false
   },
   {
-   "title": "Civil Engineer",
-   "link": "https://careers.un.org/jobSearchDescription/289629?language=en",
-   "source": "UN Careers",
-   "score": 30,
-   "track": "construction",
-   "why": [
-    "civil engineer"
-   ],
-   "deadline": "2026-12-09",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Level : CON Job ID : 289629 Job Network : Job Family : PST Department/Office : United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) Duty Station : ABYEI Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/03/2026 00:00:00 AM (New York time",
-   "first_seen": "2026-12-04",
-   "stale": false
-  },
-  {
-   "title": "Social Worker",
-   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24056/",
-   "source": "IOM",
-   "score": 30,
-   "track": "project_management",
-   "why": [
-    "coordinator",
-    "implementation",
-    "monitoring"
-   ],
-   "deadline": "2026-12-09",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Crete - Chania, Greece Introduction Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration for the bene",
-   "first_seen": "2026-11-26",
-   "stale": false
-  },
-  {
    "title": "CCAC National Project Coordinator for Zimbabwe",
    "link": "https://careers.un.org/jobSearchDescription/289752?language=en",
    "source": "UN Careers",
@@ -1745,6 +1793,22 @@
    "stale": false
   },
   {
+   "title": "Carbon Feasibility Assessment & Capacity Building",
+   "link": "https://careers.un.org/jobSearchDescription/289468?language=en",
+   "source": "UN Careers",
+   "score": 30,
+   "track": "construction",
+   "why": [
+    "building"
+   ],
+   "deadline": "2026-12-17",
+   "status": "OK",
+   "reason": "no blocker found in the text",
+   "snippet": "Level : CON Job ID : 289468 Job Network : Job Family : Environmental Affairs Department/Office : United Nations Environment Programme Duty Station : JAKARTA Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/09/2026 00:00:00 AM (New York time) Deadline : 12/17/2026 23:59:59",
+   "first_seen": "2026-12-10",
+   "stale": false
+  },
+  {
    "title": "Marine Spatial Planning Coordination Expert",
    "link": "https://careers.un.org/jobSearchDescription/289405?language=en",
    "source": "UN Careers",
@@ -1761,24 +1825,6 @@
    "stale": false
   },
   {
-   "title": "Fundraiser – Grants, Foundations & Family Funds",
-   "link": "https://reliefweb.int/job/4241713/fundraiser-grants-foundations-family-funds",
-   "source": "ReliefWeb",
-   "score": 30,
-   "track": "construction",
-   "why": [
-    "building",
-    "infrastructure",
-    "monitoring"
-   ],
-   "deadline": "2026-12-18",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Country: Netherlands Organization: Dr. Denis Mukwege Foundation Closing date: 18 Dec 2026 Title: Fundraiser – Grants, Foundations & Family Funds Location: The Hague, The Netherlands Working days: 80% full-time (Monday-Thursday) Reporting to: Executive Director About us The Dr. Denis Mukwege Foundati",
-   "first_seen": "2026-12-08",
-   "stale": false
-  },
-  {
    "title": "Associate Monitoring and Evaluation Officer (P)",
    "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24359/",
    "source": "IOM",
@@ -1792,6 +1838,24 @@
    "reason": "no blocker found in the text",
    "snippet": "Nuku’alofa, Tonga Introduction Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration for the benefit o",
    "first_seen": "2026-12-09",
+   "stale": false
+  },
+  {
+   "title": "Project Officer - AICED",
+   "link": "https://reliefweb.int/job/4241956/project-officer-aiced",
+   "source": "ReliefWeb",
+   "score": 30,
+   "track": "project_management",
+   "why": [
+    "implementation",
+    "monitoring",
+    "procurement"
+   ],
+   "deadline": "2026-12-23",
+   "status": "OK",
+   "reason": "no blocker found in the text",
+   "snippet": "Country: Egypt Organization: Plan International Closing date: 23 Dec 2026 THE ORGANISATION Plan International is an independent development and humanitarian organisation/charity/non-profit that advances children’s rights and equality for girls. We believe in the power and potential of every child bu",
+   "first_seen": "2026-12-10",
    "stale": false
   },
   {
@@ -1854,29 +1918,6 @@
    "reason": "deadline not found - open the vacancy",
    "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
    "first_seen": "2026-12-04",
-   "stale": false
-  },
-  {
-   "title": "Supply & Logistics Manager (P-4), TA (6 months), #00139661, Juba, South Sudan, East and South Africa Region (ESAR)",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597316",
-   "source": "UNICEF",
-   "score": 95,
-   "track": "procurement_contracts",
-   "why": [
-    "works",
-    "implementation",
-    "monitoring",
-    "planning",
-    "supply",
-    "contract management",
-    "procurement",
-    "+p-4"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-12-03",
    "stale": false
   },
   {
@@ -2324,25 +2365,6 @@
    "stale": false
   },
   {
-   "title": "Construction Management Senior Associate Engineer UNOPS - United Nations Office for Project Services Remote | Belem | Boa Vista | Manaus | Salvador | Grosso ICS 07",
-   "link": "https://www.impactpool.org/jobs/1250741",
-   "source": "Impactpool",
-   "score": 70,
-   "track": "construction",
-   "why": [
-    "construction",
-    "engineer",
-    "+remote",
-    "+senior"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-01",
-   "stale": false
-  },
-  {
    "title": "Deputy Representative Programme, P-4, Lusaka, Zambia, Fixed-Term, #1258",
    "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597229",
    "source": "UNICEF",
@@ -2388,75 +2410,44 @@
    "stale": false
   },
   {
-   "title": "Construction Management Associate Engineer UNOPS - United Nations Office for Project Services Remote | Salvador | Brasília | Belem | Manaus ICS 06",
-   "link": "https://www.impactpool.org/jobs/1251230",
+   "title": "Construction Management Senior Associate Engineer UNOPS - United Nations Office for Project Services Remote | Belem | Boa Vista | Manaus | Salvador | Grosso ICS 07",
+   "link": "https://www.impactpool.org/jobs/1250741",
    "source": "Impactpool",
-   "score": 65,
+   "score": 70,
    "track": "construction",
    "why": [
     "construction",
     "engineer",
-    "+remote"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-04",
-   "stale": false
-  },
-  {
-   "title": "Closing today: Senior Project Manager (Infrastructure) UNOPS - United Nations Office for Project Services N'Djamena ICS 11",
-   "link": "https://www.impactpool.org/jobs/1249737",
-   "source": "Impactpool",
-   "score": 65,
-   "track": "construction",
-   "why": [
-    "infrastructure",
-    "project manager",
+    "+remote",
     "+senior"
    ],
    "deadline": "",
    "status": "CHECK",
    "reason": "deadline not found - open the vacancy",
    "snippet": "",
-   "first_seen": "2026-11-24",
+   "first_seen": "2026-12-01",
    "stale": false
   },
   {
-   "title": "Closing today: Lead Structural Engineer UNOPS - United Nations Office for Project Services Remote | Home Based - May require travel ICSC-10 - Mid level",
-   "link": "https://www.impactpool.org/jobs/1251609",
-   "source": "Impactpool",
+   "title": "Consultant Technical and operational support to data projects, OSE, Data & Analytics, Florance, Italy, Remote-based with travel, 14.5 months, # 597472",
+   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597472",
+   "source": "UNICEF",
    "score": 65,
-   "track": "construction",
+   "track": "project_management",
    "why": [
-    "engineer",
-    "structural",
+    "building",
+    "works",
+    "monitoring",
+    "planning",
+    "project management",
+    "maintenance",
     "+remote"
    ],
    "deadline": "",
    "status": "CHECK",
    "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-04",
-   "stale": false
-  },
-  {
-   "title": "Senior Project Manager (Infrastructure) Chad ICS 11",
-   "link": "https://careers.unops.org/careersmarketplace/JobDetail/Senior-Project-Manager-Infrastructure-Chad-ICS-11/5248",
-   "source": "UNOPS",
-   "score": 65,
-   "track": "construction",
-   "why": [
-    "infrastructure",
-    "project manager",
-    "+senior"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-07",
+   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
+   "first_seen": "2026-12-10",
    "stale": false
   },
   {
@@ -2504,14 +2495,15 @@
    "stale": false
   },
   {
-   "title": "Closing tomorrow: Construction Management Lead Engineer UNOPS - United Nations Office for Project Services Les Cayes ICSC-10 - Mid level",
-   "link": "https://www.impactpool.org/jobs/1250835",
+   "title": "Construction Management Associate Engineer UNOPS - United Nations Office for Project Services Remote | Salvador | Brasília | Belem | Manaus ICS 06",
+   "link": "https://www.impactpool.org/jobs/1251230",
    "source": "Impactpool",
-   "score": 60,
+   "score": 65,
    "track": "construction",
    "why": [
     "construction",
-    "engineer"
+    "engineer",
+    "+remote"
    ],
    "deadline": "",
    "status": "CHECK",
@@ -2521,156 +2513,117 @@
    "stale": false
   },
   {
-   "title": "SWI (shelter, WASH and Infrastructure) Field Casual Worker*3 DRC - Danish Refugee Council Hama Junior - Junior level",
-   "link": "https://www.impactpool.org/jobs/1251850",
+   "title": "Job is closed: Senior Project Manager (Infrastructure) UNOPS - United Nations Office for Project Services N'Djamena ICS 11",
+   "link": "https://www.impactpool.org/jobs/1249737",
    "source": "Impactpool",
-   "score": 60,
+   "score": 65,
    "track": "construction",
    "why": [
     "infrastructure",
-    "shelter"
+    "project manager",
+    "+senior"
    ],
    "deadline": "",
    "status": "CHECK",
    "reason": "deadline not found - open the vacancy",
    "snippet": "",
-   "first_seen": "2026-12-08",
+   "first_seen": "2026-11-24",
    "stale": false
   },
   {
-   "title": "Site Engineer- Limited Duration Contract (LDC)- Area Office Hebron-for roster purposes -For Internal & External Candidates- Project Funded- Grade UNRWA - United Nations Relief and Works Agency for Pal",
-   "link": "https://www.impactpool.org/jobs/1250719",
-   "source": "Impactpool",
-   "score": 60,
-   "track": "construction",
+   "title": "Procurement Specialist (Procurement & Contract Management)",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5445",
+   "source": "UNOPS",
+   "score": 65,
+   "track": "procurement_contracts",
    "why": [
-    "site engineer",
-    "works"
+    "contract management",
+    "procurement",
+    "+specialist"
    ],
    "deadline": "",
    "status": "CHECK",
    "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-01",
+   "snippet": "Procurement Specialist (Procurement & Contract Management)",
+   "first_seen": "2026-12-10",
    "stale": false
   },
   {
-   "title": "Site Engineer- Limited Duration Contract (LDC)- Area Office Jerusalem- For Internal & External Candidates- Project Funded- Grade UNRWA - United Nations Relief and Works Agency for Palestinian Refugees",
-   "link": "https://www.impactpool.org/jobs/1250724",
-   "source": "Impactpool",
-   "score": 60,
-   "track": "construction",
+   "title": "Senior Project Manager (Implementation)",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5463",
+   "source": "UNOPS",
+   "score": 65,
+   "track": "project_management",
    "why": [
-    "site engineer",
-    "works"
+    "implementation",
+    "project manager",
+    "+senior"
    ],
    "deadline": "",
    "status": "CHECK",
    "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-01",
+   "snippet": "Senior Project Manager (Implementation)",
+   "first_seen": "2026-12-10",
    "stale": false
   },
   {
-   "title": "Infrastructure Field Engineer (Consultant) IOM - International Organization for Migration UG - Ungraded",
-   "link": "https://www.impactpool.org/jobs/1244841",
-   "source": "Impactpool",
-   "score": 60,
+   "title": "Construction Management Senior Associate Engineer",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/4972",
+   "source": "UNOPS",
+   "score": 65,
    "track": "construction",
    "why": [
+    "construction",
     "engineer",
-    "infrastructure"
+    "+senior"
    ],
    "deadline": "",
    "status": "CHECK",
    "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-08",
+   "snippet": "Construction Management Senior Associate Engineer",
+   "first_seen": "2026-12-10",
    "stale": false
   },
   {
-   "title": "Civil/Structural Engineer FAO - Food and Agriculture Organization of the United Nations Multiple locations Consultant - Contractors Agreement - Consultancy",
-   "link": "https://www.impactpool.org/jobs/1250727",
-   "source": "Impactpool",
+   "title": "Re-advertisement: Security Manager, P-4, FT, #063635, Abuja- Nigeria, WCAR",
+   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/595419",
+   "source": "UNICEF",
    "score": 60,
-   "track": "construction",
+   "track": "project_management",
    "why": [
-    "engineer",
-    "structural"
+    "building",
+    "works",
+    "implementation",
+    "monitoring",
+    "planning",
+    "+p-4"
    ],
    "deadline": "",
    "status": "CHECK",
    "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-01",
+   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
+   "first_seen": "2026-12-10",
    "stale": false
   },
   {
-   "title": "CON 2026 068 | Shelter and Social Infrastructure Consultant (Field Engineering) IOM - International Organization for Migration Marawi UG - Ungraded",
-   "link": "https://www.impactpool.org/jobs/1251792",
-   "source": "Impactpool",
+   "title": "Education Manager (P-4), FT, #084124, Kinshasa, DR of the Congo - WCAR",
+   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597466",
+   "source": "UNICEF",
    "score": 60,
    "track": "construction",
    "why": [
-    "infrastructure",
-    "shelter"
+    "building",
+    "quality control",
+    "works",
+    "monitoring",
+    "planning",
+    "+p-4"
    ],
    "deadline": "",
    "status": "CHECK",
    "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-07",
-   "stale": false
-  },
-  {
-   "title": "Shelter Coordinator Libya-Tripoli/Misrata NRC - Norwegian Refugee Council Misrata Mid - Mid level",
-   "link": "https://www.impactpool.org/jobs/1251246",
-   "source": "Impactpool",
-   "score": 60,
-   "track": "construction",
-   "why": [
-    "shelter",
-    "coordinator"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-04",
-   "stale": false
-  },
-  {
-   "title": "Field Monitoring Engineer CTG - Committed To Good Ukraine Mid - Mid level",
-   "link": "https://www.impactpool.org/jobs/1207655",
-   "source": "Impactpool",
-   "score": 60,
-   "track": "construction",
-   "why": [
-    "engineer",
-    "monitoring"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-11-22",
-   "stale": false
-  },
-  {
-   "title": "Closing today: Project Manager (Infrastructure) UNOPS - United Nations Office for Project Services Kyiv ICSC-10 - Mid level",
-   "link": "https://www.impactpool.org/jobs/1251612",
-   "source": "Impactpool",
-   "score": 60,
-   "track": "construction",
-   "why": [
-    "infrastructure",
-    "project manager"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-04",
+   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
+   "first_seen": "2026-12-10",
    "stale": false
   },
   {
@@ -2825,28 +2778,6 @@
    "stale": false
   },
   {
-   "title": "Health Specialist, NO-3, Temporary Position, 364 days, #00139035, Lusaka, Zambia",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597219",
-   "source": "UNICEF",
-   "score": 60,
-   "track": "project_management",
-   "why": [
-    "works",
-    "implementation",
-    "monitoring",
-    "planning",
-    "facilities",
-    "+remote",
-    "+specialist"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-12-03",
-   "stale": false
-  },
-  {
    "title": "Planning & Monitoring Officer (budget& planification) (NO-1), TA (364 days), #00132135, Algiers - Algeria (MENA)",
    "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597296",
    "source": "UNICEF",
@@ -2925,6 +2856,210 @@
    "reason": "deadline not found - open the vacancy",
    "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
    "first_seen": "2026-11-20",
+   "stale": false
+  },
+  {
+   "title": "Closing today: Construction Management Lead Engineer UNOPS - United Nations Office for Project Services Les Cayes ICSC-10 - Mid level",
+   "link": "https://www.impactpool.org/jobs/1250835",
+   "source": "Impactpool",
+   "score": 60,
+   "track": "construction",
+   "why": [
+    "construction",
+    "engineer"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-12-04",
+   "stale": false
+  },
+  {
+   "title": "SWI (shelter, WASH and Infrastructure) Field Casual Worker*3 DRC - Danish Refugee Council Hama Junior - Junior level",
+   "link": "https://www.impactpool.org/jobs/1251850",
+   "source": "Impactpool",
+   "score": 60,
+   "track": "construction",
+   "why": [
+    "infrastructure",
+    "shelter"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-12-08",
+   "stale": false
+  },
+  {
+   "title": "Site Engineer- Limited Duration Contract (LDC)- Area Office Hebron-for roster purposes -For Internal & External Candidates- Project Funded- Grade UNRWA - United Nations Relief and Works Agency for Pal",
+   "link": "https://www.impactpool.org/jobs/1250719",
+   "source": "Impactpool",
+   "score": 60,
+   "track": "construction",
+   "why": [
+    "site engineer",
+    "works"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-12-01",
+   "stale": false
+  },
+  {
+   "title": "Site Engineer- Limited Duration Contract (LDC)- Area Office Jerusalem- For Internal & External Candidates- Project Funded- Grade UNRWA - United Nations Relief and Works Agency for Palestinian Refugees",
+   "link": "https://www.impactpool.org/jobs/1250724",
+   "source": "Impactpool",
+   "score": 60,
+   "track": "construction",
+   "why": [
+    "site engineer",
+    "works"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-12-01",
+   "stale": false
+  },
+  {
+   "title": "Infrastructure Field Engineer (Consultant) IOM - International Organization for Migration UG - Ungraded",
+   "link": "https://www.impactpool.org/jobs/1244841",
+   "source": "Impactpool",
+   "score": 60,
+   "track": "construction",
+   "why": [
+    "engineer",
+    "infrastructure"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-12-08",
+   "stale": false
+  },
+  {
+   "title": "Civil/Structural Engineer FAO - Food and Agriculture Organization of the United Nations Multiple locations Consultant - Contractors Agreement - Consultancy",
+   "link": "https://www.impactpool.org/jobs/1250727",
+   "source": "Impactpool",
+   "score": 60,
+   "track": "construction",
+   "why": [
+    "engineer",
+    "structural"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-12-01",
+   "stale": false
+  },
+  {
+   "title": "CON 2026 068 | Shelter and Social Infrastructure Consultant (Field Engineering) IOM - International Organization for Migration Marawi UG - Ungraded",
+   "link": "https://www.impactpool.org/jobs/1251792",
+   "source": "Impactpool",
+   "score": 60,
+   "track": "construction",
+   "why": [
+    "infrastructure",
+    "shelter"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-12-07",
+   "stale": false
+  },
+  {
+   "title": "Shelter Coordinator Libya-Tripoli/Misrata NRC - Norwegian Refugee Council Misrata Mid - Mid level",
+   "link": "https://www.impactpool.org/jobs/1251246",
+   "source": "Impactpool",
+   "score": 60,
+   "track": "construction",
+   "why": [
+    "shelter",
+    "coordinator"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-12-04",
+   "stale": false
+  },
+  {
+   "title": "Field Monitoring Engineer CTG - Committed To Good Ukraine Mid - Mid level",
+   "link": "https://www.impactpool.org/jobs/1207655",
+   "source": "Impactpool",
+   "score": 60,
+   "track": "construction",
+   "why": [
+    "engineer",
+    "monitoring"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-11-22",
+   "stale": false
+  },
+  {
+   "title": "Job is closed: Project Manager (Infrastructure) UNOPS - United Nations Office for Project Services Kyiv ICSC-10 - Mid level",
+   "link": "https://www.impactpool.org/jobs/1251612",
+   "source": "Impactpool",
+   "score": 60,
+   "track": "construction",
+   "why": [
+    "infrastructure",
+    "project manager"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-12-04",
+   "stale": false
+  },
+  {
+   "title": "Lead Structural Engineer",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5420",
+   "source": "UNOPS",
+   "score": 60,
+   "track": "construction",
+   "why": [
+    "engineer",
+    "structural"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "Lead Structural Engineer",
+   "first_seen": "2026-12-10",
+   "stale": false
+  },
+  {
+   "title": "Construction Management Associate Engineer",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5214",
+   "source": "UNOPS",
+   "score": 60,
+   "track": "construction",
+   "why": [
+    "construction",
+    "engineer"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "Construction Management Associate Engineer",
+   "first_seen": "2026-12-10",
    "stale": false
   },
   {
@@ -3096,27 +3231,6 @@
    "stale": false
   },
   {
-   "title": "Administrative Specialist (P-3), TA (364 days), #139640, Port Sudan, Sudan (the)-ESAR",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597317",
-   "source": "UNICEF",
-   "score": 55,
-   "track": "construction",
-   "why": [
-    "works",
-    "implementation",
-    "contracts",
-    "premises",
-    "+p-3",
-    "+specialist"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-12-03",
-   "stale": false
-  },
-  {
    "title": "Health Specialist (NO-3), FT, #139342, Manila – Philippines, APR",
    "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597319",
    "source": "UNICEF",
@@ -3239,6 +3353,26 @@
    "reason": "deadline not found - open the vacancy",
    "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
    "first_seen": "2026-11-16",
+   "stale": false
+  },
+  {
+   "title": "Nutrition Manager, P-4, FT, #139193, N'Djamena, Chad - WCAR",
+   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597470",
+   "source": "UNICEF",
+   "score": 50,
+   "track": "construction",
+   "why": [
+    "building",
+    "works",
+    "monitoring",
+    "planning",
+    "+p-4"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
+   "first_seen": "2026-12-10",
    "stale": false
   },
   {
@@ -3726,26 +3860,6 @@
    "stale": false
   },
   {
-   "title": "International Consultant – Development of Parenting Support Programmes Based on the Pacific Parenting Toolkit for Target Countries, UNICEF Pacific Multi Country Office – SBC and ECD Section, 6.7 month",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597189",
-   "source": "UNICEF",
-   "score": 45,
-   "track": "construction",
-   "why": [
-    "building",
-    "works",
-    "implementation",
-    "monitoring",
-    "+remote"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "Contract Duration – 6.7 months Working arrangement: Home Based with trip UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and pro",
-   "first_seen": "2026-11-25",
-   "stale": false
-  },
-  {
    "title": "Re-advertisement: Social Policy Specialist (NO-3), FT, #131120, Kinshasa, Dem. Rep. of Congo - WCAR",
    "link": "https://careers.pageuppeople.com/671/cw/en-us/job/594627",
    "source": "UNICEF",
@@ -3806,21 +3920,61 @@
    "stale": false
   },
   {
-   "title": "Closing today: Capacity Building Senior Officer (Workshop Facilitator/Resource Person) UNOPS - United Nations Office for Project Services Remote | Home Based - May require travel ICS 09",
-   "link": "https://www.impactpool.org/jobs/1251514",
-   "source": "Impactpool",
+   "title": "Partnerships Specialist, P-3, TA (6 months), #139722, Bangui, Central Afr.Rep. -WCAR",
+   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597463",
+   "source": "UNICEF",
    "score": 40,
    "track": "construction",
    "why": [
-    "building",
-    "+remote",
-    "+senior"
+    "works",
+    "monitoring",
+    "+p-3",
+    "+senior",
+    "+specialist"
    ],
    "deadline": "",
    "status": "CHECK",
    "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-04",
+   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
+   "first_seen": "2026-12-10",
+   "stale": false
+  },
+  {
+   "title": "Batch Recruitment (2 positions): Fund Raising Manager (Innovative and Alternative Finance), P-4, Fixed Term Position, PFP, Rome, Italy",
+   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597467",
+   "source": "UNICEF",
+   "score": 40,
+   "track": "project_management",
+   "why": [
+    "works",
+    "monitoring",
+    "planning",
+    "+p-4"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
+   "first_seen": "2026-12-10",
+   "stale": false
+  },
+  {
+   "title": "Information Data Management and Coordination Consultant – Ebola and Public Health Emergencies (National-only) Abuja, Nigeria (office based) 11 months #597474",
+   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597474",
+   "source": "UNICEF",
+   "score": 40,
+   "track": "project_management",
+   "why": [
+    "works",
+    "implementation",
+    "monitoring",
+    "supply"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "Working arrangement: Abuja-based, with presence at the NCDC EOC(s) as required and approved travel to affected and high-risk states. Deliverable-based supervision by the Contract Manager, with technical inputs from Health, SBC/RCCE, WASH, Child Protection, Supply and Emergency teams. UNICEF works in",
+   "first_seen": "2026-12-10",
    "stale": false
   },
   {
@@ -3940,26 +4094,6 @@
    "reason": "deadline not found - open the vacancy",
    "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
    "first_seen": "2026-12-04",
-   "stale": false
-  },
-  {
-   "title": "WASH Coordination Consultant (Global Support Hub), EMOPS – GCCS-GWC Rome, Italy, Home-Based Consultancy with travel, 7.5 months, # 597333",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597333",
-   "source": "UNICEF",
-   "score": 40,
-   "track": "project_management",
-   "why": [
-    "works",
-    "monitoring",
-    "planning",
-    "+remote",
-    "+home-based"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-12-03",
    "stale": false
   },
   {
@@ -4097,30 +4231,14 @@
    "stale": false
   },
   {
-   "title": "Construction Manager - Mauritania The HALO Trust Mauritania Senior - Senior level",
-   "link": "https://www.impactpool.org/jobs/1249507",
+   "title": "Job is closed: Capacity Building Senior Officer (Workshop Facilitator/Resource Person) UNOPS - United Nations Office for Project Services Remote | Home Based - May require travel ICS 09",
+   "link": "https://www.impactpool.org/jobs/1251514",
    "source": "Impactpool",
-   "score": 35,
+   "score": 40,
    "track": "construction",
    "why": [
-    "construction",
-    "+senior"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-11-23",
-   "stale": false
-  },
-  {
-   "title": "Senior Civil Engineering Project Manager (SCE-PPM-2026-239-LD) CERN - European Organization for Nuclear Research Geneva 6-7",
-   "link": "https://www.impactpool.org/jobs/1251399",
-   "source": "Impactpool",
-   "score": 35,
-   "track": "project_management",
-   "why": [
-    "project manager",
+    "building",
+    "+remote",
     "+senior"
    ],
    "deadline": "",
@@ -4131,71 +4249,22 @@
    "stale": false
   },
   {
-   "title": "Civil Engineer UNOPS - United Nations Office for Project Services Remote | N'Djamena ICS 09",
-   "link": "https://www.impactpool.org/jobs/1251884",
-   "source": "Impactpool",
+   "title": "Shock-Responsive Social Protection and EUCARES Coordination Consultant, Programme Section, Bridgetown, Barbados (remote with travel), 7.5 months – Req: 597465",
+   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597465",
+   "source": "UNICEF",
    "score": 35,
    "track": "construction",
    "why": [
-    "civil engineer",
+    "building",
+    "works",
+    "implementation",
     "+remote"
    ],
    "deadline": "",
    "status": "CHECK",
    "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-08",
-   "stale": false
-  },
-  {
-   "title": "High Voltage Electrical Engineer Proxima Fusion Munich | Oxford Senior - Senior level",
-   "link": "https://www.impactpool.org/jobs/1250202",
-   "source": "Impactpool",
-   "score": 35,
-   "track": "construction",
-   "why": [
-    "engineer",
-    "+senior"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-11-26",
-   "stale": false
-  },
-  {
-   "title": "Project Management Support Senior Assistant",
-   "link": "https://careers.unops.org/careersmarketplace/JobDetail/Project-Management-Support-Senior-Assistant/5244",
-   "source": "UNOPS",
-   "score": 35,
-   "track": "project_management",
-   "why": [
-    "project management",
-    "+senior"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-05",
-   "stale": false
-  },
-  {
-   "title": "Project Management Support Senior Assistant",
-   "link": "https://careers.unops.org/careersmarketplace/JobDetail/Project-Management-Support-Senior-Assistant/4987",
-   "source": "UNOPS",
-   "score": 35,
-   "track": "project_management",
-   "why": [
-    "project management",
-    "+senior"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-09",
+   "snippet": "Contract Duration : 7.5 months Working arrangement: Remote with travel ************************************************************************************ UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from ea",
+   "first_seen": "2026-12-10",
    "stale": false
   },
   {
@@ -4332,25 +4401,6 @@
    "stale": false
   },
   {
-   "title": "Data Analyst Consultant, UNICEF Office of Emergency Programmes (EMOPS) – Global Cluster Coordination Section (GCCS), Rome, Italy, 7.5 months (remote) #597348",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597348",
-   "source": "UNICEF",
-   "score": 35,
-   "track": "project_management",
-   "why": [
-    "works",
-    "monitoring",
-    "planning",
-    "+remote"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-12-04",
-   "stale": false
-  },
-  {
    "title": "WASH Specialist - Safe and Sustainable Water (P-4), FT, #00133998, Global Programme Division - WASH Nairobi, Kenya CoE",
    "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597347",
    "source": "UNICEF",
@@ -4446,45 +4496,48 @@
    "stale": false
   },
   {
-   "title": "CONSTRUCTION TECHNICIAN UNISFA - United Nations Interim Security Force for Abyei Abyei CON",
-   "link": "https://www.impactpool.org/jobs/1251798",
+   "title": "Construction Manager - Mauritania The HALO Trust Mauritania Senior - Senior level",
+   "link": "https://www.impactpool.org/jobs/1249507",
    "source": "Impactpool",
-   "score": 30,
+   "score": 35,
    "track": "construction",
    "why": [
-    "construction"
+    "construction",
+    "+senior"
    ],
    "deadline": "",
    "status": "CHECK",
    "reason": "deadline not found - open the vacancy",
    "snippet": "",
-   "first_seen": "2026-12-07",
+   "first_seen": "2026-11-23",
    "stale": false
   },
   {
-   "title": "QUANTITY SURVEYOR/ CAD DRAFTSMAN UNISFA - United Nations Interim Security Force for Abyei Abyei CON",
-   "link": "https://www.impactpool.org/jobs/1251802",
+   "title": "Senior Civil Engineering Project Manager (SCE-PPM-2026-239-LD) CERN - European Organization for Nuclear Research Geneva 6-7",
+   "link": "https://www.impactpool.org/jobs/1251399",
    "source": "Impactpool",
-   "score": 30,
-   "track": "construction",
+   "score": 35,
+   "track": "project_management",
    "why": [
-    "surveyor"
+    "project manager",
+    "+senior"
    ],
    "deadline": "",
    "status": "CHECK",
    "reason": "deadline not found - open the vacancy",
    "snippet": "",
-   "first_seen": "2026-12-07",
+   "first_seen": "2026-12-04",
    "stale": false
   },
   {
-   "title": "Site Engineer (Civil) UNOPS - United Nations Office for Project Services Blantyre | Mzuzu | Lilongwe | Salima ICS 08",
-   "link": "https://www.impactpool.org/jobs/1252027",
+   "title": "Closing tomorrow: Civil Engineer UNOPS - United Nations Office for Project Services Remote | N'Djamena ICS 09",
+   "link": "https://www.impactpool.org/jobs/1251884",
    "source": "Impactpool",
-   "score": 30,
+   "score": 35,
    "track": "construction",
    "why": [
-    "site engineer"
+    "civil engineer",
+    "+remote"
    ],
    "deadline": "",
    "status": "CHECK",
@@ -4494,195 +4547,208 @@
    "stale": false
   },
   {
-   "title": "Programme Associate (Engineer) SSA6 WFP - World Food Programme Bishkek SSA6",
-   "link": "https://www.impactpool.org/jobs/1251185",
+   "title": "High Voltage Electrical Engineer Proxima Fusion Munich | Oxford Senior - Senior level",
+   "link": "https://www.impactpool.org/jobs/1250202",
    "source": "Impactpool",
-   "score": 30,
+   "score": 35,
    "track": "construction",
    "why": [
-    "engineer"
+    "engineer",
+    "+senior"
    ],
    "deadline": "",
    "status": "CHECK",
    "reason": "deadline not found - open the vacancy",
    "snippet": "",
-   "first_seen": "2026-12-04",
+   "first_seen": "2026-11-26",
    "stale": false
   },
   {
-   "title": "Quantity Surveyor/Change Management Stegra Stockholm | Boden Mid - Mid level",
-   "link": "https://www.impactpool.org/jobs/1248470",
-   "source": "Impactpool",
-   "score": 30,
-   "track": "construction",
-   "why": [
-    "surveyor"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-11-17",
-   "stale": false
-  },
-  {
-   "title": "Closing today: Civil Engineer UNISFA - United Nations Interim Security Force for Abyei Abyei CON",
-   "link": "https://www.impactpool.org/jobs/1251493",
-   "source": "Impactpool",
-   "score": 30,
-   "track": "construction",
-   "why": [
-    "civil engineer"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-04",
-   "stale": false
-  },
-  {
-   "title": "Closing tomorrow: Program Assistant (WASH and Infrastructure) CTG - Committed To Good Marsabit | Moyale Mid - Mid level",
-   "link": "https://www.impactpool.org/jobs/1251038",
-   "source": "Impactpool",
-   "score": 30,
-   "track": "construction",
-   "why": [
-    "infrastructure"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-09",
-   "stale": false
-  },
-  {
-   "title": "Consultant Type A: WASH Field Engineer IOM - International Organization for Migration Chuuk UG - Ungraded",
-   "link": "https://www.impactpool.org/jobs/1251753",
-   "source": "Impactpool",
-   "score": 30,
-   "track": "construction",
-   "why": [
-    "engineer"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-06",
-   "stale": false
-  },
-  {
-   "title": "Electrical Project Engineer (EN-EL-CS-2026-187-GRAP) CERN - European Organization for Nuclear Research Geneva Mid",
-   "link": "https://www.impactpool.org/jobs/1251095",
-   "source": "Impactpool",
-   "score": 30,
-   "track": "construction",
-   "why": [
-    "engineer"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-04",
-   "stale": false
-  },
-  {
-   "title": "TEMPORARY POST - Civil Engineer- SOFCOM NATO - North Atlantic Treaty Organization Mons NATO Grade G17",
-   "link": "https://www.impactpool.org/jobs/1248079",
-   "source": "Impactpool",
-   "score": 30,
-   "track": "construction",
-   "why": [
-    "civil engineer"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-08",
-   "stale": false
-  },
-  {
-   "title": "Project Management Office (PMO) Analyst",
-   "link": "https://careers.unops.org/careersmarketplace/JobDetail/Project-Management-Office-PMO-Analyst/5260",
+   "title": "Project Management Support Specialist [Counter Terrorism]",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5358",
    "source": "UNOPS",
-   "score": 30,
+   "score": 35,
    "track": "project_management",
    "why": [
-    "project management"
+    "project management",
+    "+specialist"
    ],
    "deadline": "",
    "status": "CHECK",
    "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-04",
+   "snippet": "Project Management Support Specialist [Counter Terrorism]",
+   "first_seen": "2026-12-10",
    "stale": false
   },
   {
-   "title": "Project Management Office Analyst",
-   "link": "https://careers.unops.org/careersmarketplace/JobDetail/Project-Management-Office-Analyst/5242",
+   "title": "Senior Project Manager (Health Systems)",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5252",
    "source": "UNOPS",
-   "score": 30,
+   "score": 35,
    "track": "project_management",
    "why": [
-    "project management"
+    "project manager",
+    "+senior"
    ],
    "deadline": "",
    "status": "CHECK",
    "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-05",
+   "snippet": "Senior Project Manager (Health Systems)",
+   "first_seen": "2026-12-10",
    "stale": false
   },
   {
-   "title": "Project Management Support Assistant",
-   "link": "https://careers.unops.org/careersmarketplace/JobDetail/Project-Management-Support-Assistant/5266",
+   "title": "Monitoring and Evaluation Senior Officer",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5362",
    "source": "UNOPS",
-   "score": 30,
+   "score": 35,
    "track": "project_management",
    "why": [
-    "project management"
+    "monitoring",
+    "+senior"
    ],
    "deadline": "",
    "status": "CHECK",
    "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-08",
+   "snippet": "Monitoring and Evaluation Senior Officer",
+   "first_seen": "2026-12-10",
    "stale": false
   },
   {
-   "title": "Lead Engineer (Electrical)",
-   "link": "https://careers.unops.org/careersmarketplace/JobDetail/Lead-Engineer-Electrical/5276",
+   "title": "Project Management Support Senior Assistant",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5244",
    "source": "UNOPS",
+   "score": 35,
+   "track": "project_management",
+   "why": [
+    "project management",
+    "+senior"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "Project Management Support Senior Assistant",
+   "first_seen": "2026-12-10",
+   "stale": false
+  },
+  {
+   "title": "Project Management Support Specialist",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5364",
+   "source": "UNOPS",
+   "score": 35,
+   "track": "project_management",
+   "why": [
+    "project management",
+    "+specialist"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "Project Management Support Specialist",
+   "first_seen": "2026-12-10",
+   "stale": false
+  },
+  {
+   "title": "Finance Senior Analyst (Planning and Budgeting)",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5404",
+   "source": "UNOPS",
+   "score": 35,
+   "track": "project_management",
+   "why": [
+    "planning",
+    "+senior"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "Finance Senior Analyst (Planning and Budgeting)",
+   "first_seen": "2026-12-10",
+   "stale": false
+  },
+  {
+   "title": "Project Management Support Senior Associate",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5310",
+   "source": "UNOPS",
+   "score": 35,
+   "track": "project_management",
+   "why": [
+    "project management",
+    "+senior"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "Project Management Support Senior Associate",
+   "first_seen": "2026-12-10",
+   "stale": false
+  },
+  {
+   "title": "Senior Project Manager",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5357",
+   "source": "UNOPS",
+   "score": 35,
+   "track": "project_management",
+   "why": [
+    "project manager",
+    "+senior"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "Senior Project Manager",
+   "first_seen": "2026-12-10",
+   "stale": false
+  },
+  {
+   "title": "Project Management Support Senior Assistant",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5319",
+   "source": "UNOPS",
+   "score": 35,
+   "track": "project_management",
+   "why": [
+    "project management",
+    "+senior"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "Project Management Support Senior Assistant",
+   "first_seen": "2026-12-10",
+   "stale": false
+  },
+  {
+   "title": "Capacity Building Specialist",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5399",
+   "source": "UNOPS",
+   "score": 35,
+   "track": "construction",
+   "why": [
+    "building",
+    "+specialist"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "Capacity Building Specialist",
+   "first_seen": "2026-12-10",
+   "stale": false
+  },
+  {
+   "title": "National/International Individual Consultant for Investment in children papers’, Maseru, Lesotho, 12 months",
+   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597429",
+   "source": "UNICEF",
    "score": 30,
    "track": "construction",
    "why": [
-    "engineer"
+    "building",
+    "infrastructure",
+    "works"
    ],
    "deadline": "",
    "status": "CHECK",
    "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-07",
-   "stale": false
-  },
-  {
-   "title": "Project Management Office (PMO) Analyst",
-   "link": "https://careers.unops.org/careersmarketplace/JobDetail/Project-Management-Office-PMO-Analyst/5311",
-   "source": "UNOPS",
-   "score": 30,
-   "track": "project_management",
-   "why": [
-    "project management"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-07",
+   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
+   "first_seen": "2026-12-10",
    "stale": false
   },
   {
@@ -4829,6 +4895,310 @@
    "reason": "deadline not found - open the vacancy",
    "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
    "first_seen": "2026-12-04",
+   "stale": false
+  },
+  {
+   "title": "CONSTRUCTION TECHNICIAN UNISFA - United Nations Interim Security Force for Abyei Abyei CON",
+   "link": "https://www.impactpool.org/jobs/1251798",
+   "source": "Impactpool",
+   "score": 30,
+   "track": "construction",
+   "why": [
+    "construction"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-12-07",
+   "stale": false
+  },
+  {
+   "title": "QUANTITY SURVEYOR/ CAD DRAFTSMAN UNISFA - United Nations Interim Security Force for Abyei Abyei CON",
+   "link": "https://www.impactpool.org/jobs/1251802",
+   "source": "Impactpool",
+   "score": 30,
+   "track": "construction",
+   "why": [
+    "surveyor"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-12-07",
+   "stale": false
+  },
+  {
+   "title": "Site Engineer (Civil) UNOPS - United Nations Office for Project Services Blantyre | Mzuzu | Lilongwe | Salima ICS 08",
+   "link": "https://www.impactpool.org/jobs/1252027",
+   "source": "Impactpool",
+   "score": 30,
+   "track": "construction",
+   "why": [
+    "site engineer"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-12-08",
+   "stale": false
+  },
+  {
+   "title": "Programme Associate (Engineer) SSA6 WFP - World Food Programme Bishkek SSA6",
+   "link": "https://www.impactpool.org/jobs/1251185",
+   "source": "Impactpool",
+   "score": 30,
+   "track": "construction",
+   "why": [
+    "engineer"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-12-04",
+   "stale": false
+  },
+  {
+   "title": "Quantity Surveyor/Change Management Stegra Stockholm | Boden Mid - Mid level",
+   "link": "https://www.impactpool.org/jobs/1248470",
+   "source": "Impactpool",
+   "score": 30,
+   "track": "construction",
+   "why": [
+    "surveyor"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-11-17",
+   "stale": false
+  },
+  {
+   "title": "Job is closed: Civil Engineer UNISFA - United Nations Interim Security Force for Abyei Abyei CON",
+   "link": "https://www.impactpool.org/jobs/1251493",
+   "source": "Impactpool",
+   "score": 30,
+   "track": "construction",
+   "why": [
+    "civil engineer"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-12-04",
+   "stale": false
+  },
+  {
+   "title": "TEMPORARY POST - Civil Engineer- SOFCOM NATO - North Atlantic Treaty Organization Mons NATO Grade G17",
+   "link": "https://www.impactpool.org/jobs/1248079",
+   "source": "Impactpool",
+   "score": 30,
+   "track": "construction",
+   "why": [
+    "civil engineer"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-12-08",
+   "stale": false
+  },
+  {
+   "title": "Consultant Type A: WASH Field Engineer IOM - International Organization for Migration Chuuk UG - Ungraded",
+   "link": "https://www.impactpool.org/jobs/1251753",
+   "source": "Impactpool",
+   "score": 30,
+   "track": "construction",
+   "why": [
+    "engineer"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-12-06",
+   "stale": false
+  },
+  {
+   "title": "Electrical Project Engineer (EN-EL-CS-2026-187-GRAP) CERN - European Organization for Nuclear Research Geneva Mid",
+   "link": "https://www.impactpool.org/jobs/1251095",
+   "source": "Impactpool",
+   "score": 30,
+   "track": "construction",
+   "why": [
+    "engineer"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-12-04",
+   "stale": false
+  },
+  {
+   "title": "Project Management Office Analyst",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5260",
+   "source": "UNOPS",
+   "score": 30,
+   "track": "project_management",
+   "why": [
+    "project management"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "Project Management Office Analyst",
+   "first_seen": "2026-12-10",
+   "stale": false
+  },
+  {
+   "title": "Civil Engineer",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5449",
+   "source": "UNOPS",
+   "score": 30,
+   "track": "construction",
+   "why": [
+    "civil engineer"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "Civil Engineer",
+   "first_seen": "2026-12-10",
+   "stale": false
+  },
+  {
+   "title": "Lead Engineer (Electrical)",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5276",
+   "source": "UNOPS",
+   "score": 30,
+   "track": "construction",
+   "why": [
+    "engineer"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "Lead Engineer (Electrical)",
+   "first_seen": "2026-12-10",
+   "stale": false
+  },
+  {
+   "title": "Project Management Support Associate",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5338",
+   "source": "UNOPS",
+   "score": 30,
+   "track": "project_management",
+   "why": [
+    "project management"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "Project Management Support Associate",
+   "first_seen": "2026-12-10",
+   "stale": false
+  },
+  {
+   "title": "Project Management Support Officer",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5365",
+   "source": "UNOPS",
+   "score": 30,
+   "track": "project_management",
+   "why": [
+    "project management"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "Project Management Support Officer",
+   "first_seen": "2026-12-10",
+   "stale": false
+  },
+  {
+   "title": "Project Management Support Associate (Drug Control & Crime Prevention)",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5123",
+   "source": "UNOPS",
+   "score": 30,
+   "track": "project_management",
+   "why": [
+    "project management"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "Project Management Support Associate (Drug Control & Crime Prevention)",
+   "first_seen": "2026-12-10",
+   "stale": false
+  },
+  {
+   "title": "Project Management Office Analyst",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5242",
+   "source": "UNOPS",
+   "score": 30,
+   "track": "project_management",
+   "why": [
+    "project management"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "Project Management Office Analyst",
+   "first_seen": "2026-12-10",
+   "stale": false
+  },
+  {
+   "title": "Procurement Associate",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5460",
+   "source": "UNOPS",
+   "score": 30,
+   "track": "procurement_contracts",
+   "why": [
+    "procurement"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "Procurement Associate",
+   "first_seen": "2026-12-10",
+   "stale": false
+  },
+  {
+   "title": "Project Manager (Transactional)",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5341",
+   "source": "UNOPS",
+   "score": 30,
+   "track": "project_management",
+   "why": [
+    "project manager"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "Project Manager (Transactional)",
+   "first_seen": "2026-12-10",
+   "stale": false
+  },
+  {
+   "title": "Site Engineer (Civil)",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5340",
+   "source": "UNOPS",
+   "score": 30,
+   "track": "construction",
+   "why": [
+    "site engineer"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "Site Engineer (Civil)",
+   "first_seen": "2026-12-10",
    "stale": false
   },
   {
@@ -5124,6 +5494,24 @@
    "stale": false
   },
   {
+   "title": "Closing today: Lead Structural Engineer UNOPS - United Nations Office for Project Services Remote | Home Based - May require travel LICA 10",
+   "link": "https://www.impactpool.org/jobs/1251609",
+   "source": "Impactpool",
+   "score": 65,
+   "track": "construction",
+   "why": [
+    "engineer",
+    "structural",
+    "+remote"
+   ],
+   "deadline": "",
+   "status": "INELIGIBLE",
+   "reason": "local/national post outside BiH",
+   "snippet": "",
+   "first_seen": "2026-12-04",
+   "stale": false
+  },
+  {
    "title": "Re-advertisement: Adolescent Development Officer, NO-2, Fixed Term Position, Bangkok, Thailand, #00092273 (Open for Thai Nationals Only)",
    "link": "https://careers.pageuppeople.com/671/cw/en-us/job/595763",
    "source": "UNICEF",
@@ -5369,26 +5757,6 @@
    "stale": false
   },
   {
-   "title": "Senior Operations Associate (G-7), FT, #00137695, Assosa, Ethiopia, East and South Africa Region (ESAR)",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597352",
-   "source": "UNICEF",
-   "score": 45,
-   "track": "procurement_contracts",
-   "why": [
-    "works",
-    "implementation",
-    "contracts",
-    "supply",
-    "+senior"
-   ],
-   "deadline": "",
-   "status": "INELIGIBLE",
-   "reason": "local/national post outside BiH",
-   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-12-04",
-   "stale": false
-  },
-  {
    "title": "Technical Officer, NO-2, TA (364 days), #139641, Port Sudan, Sudan - ESAR (Open to the nationals of Sudan)",
    "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597356",
    "source": "UNICEF",
@@ -5489,6 +5857,23 @@
    "stale": false
   },
   {
+   "title": "COORDINATOR, PROGRAMME MANAGEMENT",
+   "link": "https://careers.un.org/jobSearchDescription/289605?language=en",
+   "source": "UN Careers",
+   "score": 40,
+   "track": "project_management",
+   "why": [
+    "coordinator",
+    "+p-3"
+   ],
+   "deadline": "2026-12-09",
+   "status": "INELIGIBLE",
+   "reason": "deadline passed",
+   "snippet": "Level : P-3 Job ID : 289605 Job Network : Economic, Social and Development Job Family : Programme Management Department/Office : United Nations Office at Geneva Duty Station : GENEVA Staffing Exercise : undefined Recruitment Type : Temporary Opportunities Posted Date : 12/03/2026 00:00:00 AM (New Yo",
+   "first_seen": "2026-12-04",
+   "stale": false
+  },
+  {
    "title": "Facilities Management Assistant",
    "link": "https://careers.un.org/jobSearchDescription/289330?language=en",
    "source": "UN Careers",
@@ -5563,40 +5948,6 @@
    "stale": false
   },
   {
-   "title": "Senior Shelter Assistant UNHCR - United Nations High Commissioner for Refugees Dnipro | Budapest | Odessa | Kyiv | Kharkiv | Lviv GS-5/GS-6, General Service - No need for Higher Education - Locally re",
-   "link": "https://www.impactpool.org/jobs/1251830",
-   "source": "Impactpool",
-   "score": 35,
-   "track": "construction",
-   "why": [
-    "shelter",
-    "+senior"
-   ],
-   "deadline": "",
-   "status": "INELIGIBLE",
-   "reason": "local/national post outside BiH",
-   "snippet": "",
-   "first_seen": "2026-12-08",
-   "stale": false
-  },
-  {
-   "title": "Closing tomorrow: Associate Procurement Officer ADB - Asian Development Bank Mission | Port Moresby TL-4, Technical Local - Locally recruited position - Senior level",
-   "link": "https://www.impactpool.org/jobs/1248920",
-   "source": "Impactpool",
-   "score": 35,
-   "track": "procurement_contracts",
-   "why": [
-    "procurement",
-    "+senior"
-   ],
-   "deadline": "",
-   "status": "INELIGIBLE",
-   "reason": "local/national post outside BiH",
-   "snippet": "",
-   "first_seen": "2026-12-09",
-   "stale": false
-  },
-  {
    "title": "People and Culture Associate, G-6, FT, #00137671, East Jerusalem, State of Palestine - MENAR",
    "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597459",
    "source": "UNICEF",
@@ -5632,25 +5983,6 @@
    "reason": "local/national post outside BiH",
    "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
    "first_seen": "2026-12-04",
-   "stale": false
-  },
-  {
-   "title": "Re-advertisement: Programme Officer (GRM), NOA, TA (364 days), PN#00137060, Gaza-State of Palestine, MENA",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/596574",
-   "source": "UNICEF",
-   "score": 35,
-   "track": "construction",
-   "why": [
-    "building",
-    "works",
-    "implementation",
-    "+specialist"
-   ],
-   "deadline": "",
-   "status": "INELIGIBLE",
-   "reason": "local/national post outside BiH",
-   "snippet": "This is a re-advertisement of the position. Those who applied to the previous advertisement do not need to re-apply; they are still being considered. UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early ch",
-   "first_seen": "2026-12-03",
    "stale": false
   },
   {
@@ -5730,6 +6062,40 @@
    "stale": false
   },
   {
+   "title": "Senior Shelter Assistant UNHCR - United Nations High Commissioner for Refugees Dnipro | Budapest | Odessa | Kyiv | Kharkiv | Lviv GS-5/GS-6, General Service - No need for Higher Education - Locally re",
+   "link": "https://www.impactpool.org/jobs/1251830",
+   "source": "Impactpool",
+   "score": 35,
+   "track": "construction",
+   "why": [
+    "shelter",
+    "+senior"
+   ],
+   "deadline": "",
+   "status": "INELIGIBLE",
+   "reason": "local/national post outside BiH",
+   "snippet": "",
+   "first_seen": "2026-12-08",
+   "stale": false
+  },
+  {
+   "title": "Closing today: Associate Procurement Officer ADB - Asian Development Bank Mission | Port Moresby TL-4, Technical Local - Locally recruited position - Senior level",
+   "link": "https://www.impactpool.org/jobs/1248920",
+   "source": "Impactpool",
+   "score": 35,
+   "track": "procurement_contracts",
+   "why": [
+    "procurement",
+    "+senior"
+   ],
+   "deadline": "",
+   "status": "INELIGIBLE",
+   "reason": "local/national post outside BiH",
+   "snippet": "",
+   "first_seen": "2026-12-09",
+   "stale": false
+  },
+  {
    "title": "National Consultant for the delivery of training workshops on Alternative Low-GWP Substances and Energy Efficiency in the RAC Sector for Peru",
    "link": "https://careers.un.org/jobSearchDescription/286288?language=en",
    "source": "UN Careers",
@@ -5743,6 +6109,22 @@
    "reason": "local/national post outside BiH",
    "snippet": "Level : CON Job ID : 286288 Job Network : Job Family : Environmental Affairs Department/Office : United Nations Environment Programme Duty Station : PARIS Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 11/13/2026 00:00:00 AM (New York time) Deadline : 12/09/2026 23:59:59 P",
    "first_seen": "2026-11-26",
+   "stale": false
+  },
+  {
+   "title": "Civil Engineer",
+   "link": "https://careers.un.org/jobSearchDescription/289629?language=en",
+   "source": "UN Careers",
+   "score": 30,
+   "track": "construction",
+   "why": [
+    "civil engineer"
+   ],
+   "deadline": "2026-12-09",
+   "status": "INELIGIBLE",
+   "reason": "deadline passed",
+   "snippet": "Level : CON Job ID : 289629 Job Network : Job Family : PST Department/Office : United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) Duty Station : ABYEI Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/03/2026 00:00:00 AM (New York time",
+   "first_seen": "2026-12-04",
    "stale": false
   },
   {
@@ -5819,77 +6201,77 @@
   }
  ],
  "sources": {
-  "ReliefWeb BiH + Balkans": {
-   "status": "FAIL",
-   "items": 0,
-   "matches": 0,
-   "last_ok": "2026-11-19 20:37 UTC",
-   "detail": "RuntimeError: https://reliefweb.int/jobs/rss.xml?search=country.exact:%22Bosnia%20and%20Herzegovina%22%20OR%20country.exact:Serbia%20OR%20country.exact:Montenegro%20OR%20country.exact:Croatia: 0 vacancies recognised",
-   "manual": "https://reliefweb.int/jobs?search=country.exact:%22Bosnia%20and%20Herzegovina%22"
-  },
-  "ReliefWeb": {
+  "UNICEF": {
    "status": "OK",
-   "items": 20,
-   "matches": 13,
-   "last_ok": "2026-12-09 11:22 UTC",
-   "detail": "https://reliefweb.int/jobs/rss.xml?search=construction%20OR%20engineer%20OR%20infrastructure%20OR%20rehabilitation%20OR%20shelter",
-   "manual": "https://reliefweb.int/jobs"
+   "items": 217,
+   "matches": 159,
+   "last_ok": "2026-12-10 03:00 UTC",
+   "detail": "https://careers.pageuppeople.com/671/cw/en/rss",
+   "manual": "https://jobs.unicef.org/en-us/listing/"
+  },
+  "UN Careers": {
+   "status": "OK",
+   "items": 460,
+   "matches": 31,
+   "last_ok": "2026-12-10 03:00 UTC",
+   "detail": "https://careers.un.org/jobfeed",
+   "manual": "https://careers.un.org/jobopenings?language=en"
   },
   "Impactpool": {
    "status": "OK",
    "items": 40,
-   "matches": 31,
-   "last_ok": "2026-12-09 11:22 UTC",
+   "matches": 30,
+   "last_ok": "2026-12-10 03:00 UTC",
    "detail": "https://www.impactpool.org/search?q=construction",
    "manual": "https://www.impactpool.org/search?q=construction%20engineer"
   },
-  "UNOPS": {
+  "ReliefWeb": {
    "status": "OK",
    "items": 20,
-   "matches": 8,
-   "last_ok": "2026-12-09 11:22 UTC",
-   "detail": "https://careers.unops.org/careersmarketplace/SearchJobs/feed/?listFilterMode=1&jobRecordsPerPage=200",
+   "matches": 15,
+   "last_ok": "2026-12-10 03:00 UTC",
+   "detail": "https://reliefweb.int/jobs/rss.xml?search=construction%20OR%20engineer%20OR%20infrastructure%20OR%20rehabilitation%20OR%20shelter",
+   "manual": "https://reliefweb.int/jobs"
+  },
+  "UNOPS": {
+   "status": "OK",
+   "items": 74,
+   "matches": 25,
+   "last_ok": "2026-12-10 03:00 UTC",
+   "detail": "https://rss.careers.unops.org/",
    "manual": "https://careers.unops.org/"
-  },
-  "UN Careers": {
-   "status": "OK",
-   "items": 431,
-   "matches": 29,
-   "last_ok": "2026-12-09 11:22 UTC",
-   "detail": "https://careers.un.org/jobfeed",
-   "manual": "https://careers.un.org/jobopenings?language=en"
-  },
-  "UNICEF": {
-   "status": "OK",
-   "items": 215,
-   "matches": 158,
-   "last_ok": "2026-12-09 11:22 UTC",
-   "detail": "https://careers.pageuppeople.com/671/cw/en/rss",
-   "manual": "https://jobs.unicef.org/en-us/listing/"
   },
   "Save the Children": {
    "status": "OK",
-   "items": 75,
+   "items": 74,
    "matches": 23,
-   "last_ok": "2026-12-09 11:22 UTC",
+   "last_ok": "2026-12-10 03:00 UTC",
    "detail": "hcri.fa.em2.oraclecloud.com",
    "manual": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs"
   },
   "IOM": {
    "status": "OK",
-   "items": 183,
-   "matches": 24,
-   "last_ok": "2026-12-09 11:22 UTC",
+   "items": 181,
+   "matches": 22,
+   "last_ok": "2026-12-10 03:00 UTC",
    "detail": "fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com",
    "manual": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs"
   },
   "UNDP": {
    "status": "OK",
-   "items": 111,
-   "matches": 13,
-   "last_ok": "2026-12-09 11:22 UTC",
+   "items": 120,
+   "matches": 15,
+   "last_ok": "2026-12-10 03:00 UTC",
    "detail": "estm.fa.em2.oraclecloud.com",
    "manual": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs"
+  },
+  "ReliefWeb BiH + Balkans": {
+   "status": "FAIL",
+   "items": 0,
+   "matches": 0,
+   "last_ok": "2026-11-19 20:37 UTC",
+   "detail": "RuntimeError: https://reliefweb.int/jobs/rss.xml?search=country.exact:%22Bosnia%20and%20Herzegovina%22%20OR%20country.exact:Serbia%20OR%20country.exact:Montenegro%20OR%20country.exact:Croatia: TimeoutError: The read operation timed out",
+   "manual": "https://reliefweb.int/jobs?search=country.exact:%22Bosnia%20and%20Herzegovina%22"
   }
  }
 }
