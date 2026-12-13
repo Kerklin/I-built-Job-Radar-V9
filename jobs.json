@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 09:34 UTC",
+ "updated": "2026-12-13 04:26 UTC",
  "jobs": [
   {
    "title": "Project Coordinator - Digital [Open to internal and external candidates]",
@@ -25,29 +25,6 @@
    "stale": false
   },
   {
-   "title": "RMNCH Zonal Coordinator",
-   "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18223/",
-   "source": "Save the Children",
-   "score": 90,
-   "track": "project_management",
-   "why": [
-    "building",
-    "infrastructure",
-    "coordinator",
-    "implementation",
-    "monitoring",
-    "planning",
-    "procurement",
-    "facilities"
-   ],
-   "deadline": "2026-12-12",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Ethiopia ROLE PURPOSE The RMNCH Zonal Coordinator will serve as the primary project focal point, providing overall leadership, coordination, technical oversight and day-to-day implementation support across the three project locations, Dawekachen, Golocha and Sawena woredas. The post holder will ensu",
-   "first_seen": "2026-12-01",
-   "stale": false
-  },
-  {
    "title": "Senior Coordinator Education",
    "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/17547/",
    "source": "Save the Children",
@@ -68,7 +45,7 @@
    "reason": "no blocker found in the text",
    "snippet": "Nepal The Opportunity Save the Children believes every child deserves a future. In Bhutan and around the world, we give children a healthy start in life, the opportunity to learn and protection from harm. We do whatever it takes for children – every day and in times of crisis – transforming their li",
    "first_seen": "2026-12-11",
-   "stale": false
+   "stale": true
   },
   {
    "title": "Project Manager - R2R Phase-II [Open to Internal & External Applicants]",
@@ -160,7 +137,7 @@
    "reason": "no blocker found in the text",
    "snippet": "Kenya TITLE: Education in Emergency Coordinator – Moyale TEAM/PROGRAMME : Kenya Country Office LOCATION : Moyale. GRADE : 3 CONTRACT LENGTH : National (4 months with extension subject to availability of funds) CHILD SAFEGUARDING: Level 3: the post holder will have contact with children and/or young ",
    "first_seen": "2026-12-10",
-   "stale": false
+   "stale": true
   },
   {
    "title": "Supply Chain Specialist",
@@ -183,29 +160,7 @@
    "reason": "no blocker found in the text",
    "snippet": "Uganda Supply Chain Specialist Country/Region: Uganda Country Office Location: Kampala Organization: Save the Children International Join us to lead sustainable change for children: Be part of a GLOBAL and DIVERSE community Get EXPOSURE in many different contexts Test and scale up INNOVATIVE SOLUTIO",
    "first_seen": "2026-12-10",
-   "stale": false
-  },
-  {
-   "title": "Project Manager - EF Aswan",
-   "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/17323/",
-   "source": "Save the Children",
-   "score": 85,
-   "track": "project_management",
-   "why": [
-    "project manager",
-    "implementation",
-    "planning",
-    "project management",
-    "contracts",
-    "supply",
-    "+senior"
-   ],
-   "deadline": "2026-12-17",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Egypt JOB TITLE: Project Manager (PM) (Subject to Funding from Donor) TEAM/PROGRAMME: Program Operations LOCATION: Aswan GRADE : 2 TYPE OF CONTRACT: Fixed Term CHILD SAFEGUARDING: (select only one) Level 3: the post holder will have contact with children and/or young people either frequently (e.g. o",
-   "first_seen": "2026-12-04",
-   "stale": false
+   "stale": true
   },
   {
    "title": "Project Coordinator [Open to internal and external applicants]",
@@ -322,93 +277,6 @@
    "stale": false
   },
   {
-   "title": "Consultant Type A: WASH Field Engineer",
-   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24455/",
-   "source": "IOM",
-   "score": 80,
-   "track": "construction",
-   "why": [
-    "engineer",
-    "building",
-    "construction",
-    "infrastructure",
-    "implementation",
-    "monitoring",
-    "contract management",
-    "wash infrastructure"
-   ],
-   "deadline": "2026-12-12",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Chuuk, Federated States of Micronesia Introduction Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migrati",
-   "first_seen": "2026-12-06",
-   "stale": false
-  },
-  {
-   "title": "Nutrition, Food Safety and Quality Coordinator",
-   "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18334/",
-   "source": "Save the Children",
-   "score": 80,
-   "track": "project_management",
-   "why": [
-    "infrastructure",
-    "architecture",
-    "coordinator",
-    "implementation",
-    "monitoring",
-    "project management",
-    "supply"
-   ],
-   "deadline": "2026-12-15",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Ethiopia KEY AREAS OF ACCOUNTABILITY Direct Field Implementation Participate in co-creation sessions and stakeholder consultations, providing field insights, vendor and consumer feedback, and information on local feasibility. Ensure that nutrition, food safety, safe handling, quality, consumer-trust",
-   "first_seen": "2026-12-05",
-   "stale": false
-  },
-  {
-   "title": "Education and Child Protection Programme Manager",
-   "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/17733/",
-   "source": "Save the Children",
-   "score": 80,
-   "track": "project_management",
-   "why": [
-    "building",
-    "shelter",
-    "programme manager",
-    "coordinator",
-    "implementation",
-    "monitoring"
-   ],
-   "deadline": "2026-12-15",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Lebanon ROLE PURPOSE: The Education and Child Protection Programme Manager will be responsible for the implementation and delivery of the Education and Child Protection programmes in the field. The role will include participation in technical assessments, collection and analysis of education and chi",
-   "first_seen": "2026-12-02",
-   "stale": false
-  },
-  {
-   "title": "Procurement Officer",
-   "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18355/",
-   "source": "Save the Children",
-   "score": 80,
-   "track": "procurement_contracts",
-   "why": [
-    "monitoring",
-    "procurement",
-    "bids",
-    "contracts",
-    "supply",
-    "tender"
-   ],
-   "deadline": "2026-12-15",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Ukraine Save the Children International Save the Children International is a leading global humanitarian organization that has been protecting children's rights worldwide for over 100 years. We operate in more than 100 countries, responding to emergencies, implementing innovative development program",
-   "first_seen": "2026-12-02",
-   "stale": false
-  },
-  {
    "title": "Field Assistant (2 Positions)",
    "link": "https://reliefweb.int/job/4242181/field-assistant-2-positions",
    "source": "ReliefWeb",
@@ -451,30 +319,7 @@
    "reason": "no blocker found in the text",
    "snippet": "Nepal Supply chain, Admin and Safety Security Coordinator TEAM/PROGRAMME: Supply Chain LOCATION: Nuwakot GRADE : 3 POST TYPE: 6 Months, with possible of extension. Child Safeguarding: Level 2: either the post holder will have access to personal data about children and/or young people as part of thei",
    "first_seen": "2026-12-11",
-   "stale": false
-  },
-  {
-   "title": "Project Manager – Maternal, Newborn and Child Health (MNCH)",
-   "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18310/",
-   "source": "Save the Children",
-   "score": 80,
-   "track": "project_management",
-   "why": [
-    "project manager",
-    "implementation",
-    "monitoring",
-    "planning",
-    "project management",
-    "procurement",
-    "supply",
-    "facilities"
-   ],
-   "deadline": "2026-12-19",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Laos The role We are currently looking for Project Manager – Maternal, Newborn and Child Health (MNCH) based in Luangnamtha Province. Role Purpose Save the Children is implementing a three-year project to strengthen the local health system and improve health equity for ethnic minority women and chil",
-   "first_seen": "2026-12-04",
-   "stale": false
+   "stale": true
   },
   {
    "title": "Supply Chain Associate",
@@ -673,7 +518,7 @@
    "reason": "no blocker found in the text",
    "snippet": "Kosovo TITLE: Programme Manager – Child Rights Governance TEAM / PROGRAMME: Programme Implementation LOCATION: Kosovo GRADE : 3 Post : National CHILD SAFEGUARDING: Level 3: the role holder will have contact with children and/or young people either frequently (e.g. once a week or more) or intensively",
    "first_seen": "2026-12-10",
-   "stale": false
+   "stale": true
   },
   {
    "title": "Geographical Coordinator Mitrovica North (50% LoE)",
@@ -694,7 +539,7 @@
    "reason": "no blocker found in the text",
    "snippet": "Kosovo TITLE: Geographical Coordinator Mitrovica North (50% LoE) TEAM / PROGRAMME: Programme Implementation LOCATION: Mitrovica North GRADE : 4 Post: National CHILD SAFEGUARDING: Level 3: the role holder will have contact with children and/or young people either frequently (e.g. once a week or more)",
    "first_seen": "2026-12-10",
-   "stale": false
+   "stale": true
   },
   {
    "title": "Culture Planning, Monitoring, Evaluation and Learning (PMEL) Adviser",
@@ -804,26 +649,6 @@
    "stale": false
   },
   {
-   "title": "Kumwe Hub Coordinator",
-   "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18349/",
-   "source": "Save the Children",
-   "score": 70,
-   "track": "project_management",
-   "why": [
-    "infrastructure",
-    "coordinator",
-    "implementation",
-    "planning",
-    "project management"
-   ],
-   "deadline": "2026-12-14",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Kenya ROLE PURPOSE: Kumwe Hub is the innovative finance arm of Save the Children International. Kumwe Hub supports the growth, success, and sustainability of locally led businesses and innovations that have a positive impact on children, youth and families. Kumwe Hub is scaling its Refugee-led Digit",
-   "first_seen": "2026-12-02",
-   "stale": false
-  },
-  {
    "title": "Country Coordinator (Open to internal and external candidates)",
    "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38133/",
    "source": "UNDP",
@@ -860,26 +685,6 @@
    "reason": "no blocker found in the text",
    "snippet": "Level : P-3 Job ID : 287343 Job Network : Logistics, Transportation and Supply Chain Job Family : Logistics and Supply Chain Department/Office : Department of Operational Support Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 11/",
    "first_seen": "2026-11-21",
-   "stale": false
-  },
-  {
-   "title": "Senior Supply Chain Associate",
-   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/20939/",
-   "source": "IOM",
-   "score": 65,
-   "track": "procurement_contracts",
-   "why": [
-    "building",
-    "works",
-    "supply",
-    "procurement",
-    "+senior"
-   ],
-   "deadline": "2026-12-13",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Port Moresby, Papua New Guinea Introduction Established in 1951, IOM is a Related Organization of the United Nations, and as the leading UN agency in the field of migration, works closely with governmental, intergovernmental and non-governmental partners. IOM is dedicated to promoting humane and ord",
-   "first_seen": "2026-11-27",
    "stale": false
   },
   {
@@ -920,7 +725,7 @@
    "reason": "no blocker found in the text",
    "snippet": "Nepal The Opportunity Save the Children believes every child deserves a future. In Bhutan and around the world, we give children a healthy start in life, the opportunity to learn and protection from harm. We do whatever it takes for children – every day and in times of crisis – transforming their li",
    "first_seen": "2026-12-11",
-   "stale": false
+   "stale": true
   },
   {
    "title": "Oficial WASH Shelter & Infrastructure - Maracaibo",
@@ -955,25 +760,6 @@
    "reason": "no blocker found in the text",
    "snippet": "Level : CON Job ID : 289537 Job Network : Job Family : Environmental Affairs Department/Office : United Nations Environment Programme Duty Station : PARIS Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/01/2026 00:00:00 AM (New York time) Deadline : 12/14/2026 23:59:59 P",
    "first_seen": "2026-12-02",
-   "stale": false
-  },
-  {
-   "title": "Coordinator- Child Protection",
-   "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18391/",
-   "source": "Save the Children",
-   "score": 60,
-   "track": "project_management",
-   "why": [
-    "coordinator",
-    "implementation",
-    "monitoring",
-    "project manager"
-   ],
-   "deadline": "2026-12-14",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Bangladesh Save the Children invites applications for the above-mentioned position. We are committed to equal employment opportunities, regardless of gender, sexual orientation, race, colour, ethnic origin, nationality, disability, age, or beliefs and religion. We are committed to diversifying our s",
-   "first_seen": "2026-12-07",
    "stale": false
   },
   {
@@ -1015,8 +801,8 @@
    "stale": false
   },
   {
-   "title": "MEAL Coordinator",
-   "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18344/",
+   "title": "Coordinator- Child Protection",
+   "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18391/",
    "source": "Save the Children",
    "score": 60,
    "track": "project_management",
@@ -1024,14 +810,14 @@
     "coordinator",
     "implementation",
     "monitoring",
-    "planning"
+    "project manager"
    ],
-   "deadline": "2026-12-15",
+   "deadline": "2026-12-14",
    "status": "OK",
    "reason": "no blocker found in the text",
-   "snippet": "Ethiopia CHILD SAFEGUARDING: Level 3 – The post holder may have regular contact with children and communities through project activities and field visits and is required to comply with Save the Children safeguarding policies and procedures. Risk and Compliance: The role holder is required to carry o",
-   "first_seen": "2026-12-05",
-   "stale": false
+   "snippet": "Bangladesh Save the Children invites applications for the above-mentioned position. We are committed to equal employment opportunities, regardless of gender, sexual orientation, race, colour, ethnic origin, nationality, disability, age, or beliefs and religion. We are committed to diversifying our s",
+   "first_seen": "2026-12-07",
+   "stale": true
   },
   {
    "title": "ICT support in IT Network maintenance and upgrade works",
@@ -1084,26 +870,7 @@
    "reason": "no blocker found in the text",
    "snippet": "Nigeria JOB TITLE: Community Based Monitoring, Evaluation, Accountability and Learning (MEAL) Assistant WORK UNIT: Program Development Impact & Influence - MEAL LOCATION: Bama LGA, Borno State GRADE: 5 POST TYPE: National CHILD SAFEGUARDING: Level 3- The responsibilities of the post may require the ",
    "first_seen": "2026-12-08",
-   "stale": false
-  },
-  {
-   "title": "Senior Renewable Energy Engineer",
-   "link": "https://careers.un.org/jobSearchDescription/289214?language=en",
-   "source": "UN Careers",
-   "score": 55,
-   "track": "construction",
-   "why": [
-    "engineer",
-    "works",
-    "supply",
-    "+senior"
-   ],
-   "deadline": "2026-12-12",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Level : Job ID : 289214 Job Network : Logistics, Transportation and Supply Chain Job Family : Engineering Department/Office : United Nations Relief and Works Agency (UNRWA) Duty Station : HQ Amman Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 11/29/202",
-   "first_seen": "2026-11-29",
-   "stale": false
+   "stale": true
   },
   {
    "title": "Consultant - Climate Finance and Investment Planning",
@@ -1140,7 +907,7 @@
    "reason": "no blocker found in the text",
    "snippet": "Bangladesh Save the Children invites applications for the above-mentioned position. We are committed to equal employment opportunities, regardless of gender, sexual orientation, race, colour, ethnic origin, nationality, disability, age, or beliefs and religion. We are committed to diversifying our s",
    "first_seen": "2026-12-06",
-   "stale": false
+   "stale": true
   },
   {
    "title": "Program Coordinator – Health Systems - Zanzibar (National)",
@@ -1158,7 +925,7 @@
    "reason": "no blocker found in the text",
    "snippet": "Tanzania, United Republic of ROLE PURPOSE: Save the Children Tanzania, with funding from the Hilton Foundation, is implementing a three year project to strengthen ECD delivery institutions and health systems in Zanzibar, ensuring children aged 0–3 years and their caregivers access quality nurturing ",
    "first_seen": "2026-12-08",
-   "stale": false
+   "stale": true
   },
   {
    "title": "Procurement Officer",
@@ -1233,24 +1000,6 @@
    "stale": false
   },
   {
-   "title": "Coordinator- Case Management",
-   "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18390/",
-   "source": "Save the Children",
-   "score": 45,
-   "track": "project_management",
-   "why": [
-    "coordinator",
-    "monitoring",
-    "+specialist"
-   ],
-   "deadline": "2026-12-14",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Bangladesh Save the Children invites applications for the above-mentioned position. We are committed to equal employment opportunities, regardless of gender, sexual orientation, race, colour, ethnic origin, nationality, disability, age, or beliefs and religion. We are committed to diversifying our s",
-   "first_seen": "2026-12-07",
-   "stale": false
-  },
-  {
    "title": "Data Analyst International Consultant (Category A)",
    "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24465/",
    "source": "IOM",
@@ -1271,6 +1020,24 @@
    "stale": false
   },
   {
+   "title": "Coordinator- Case Management",
+   "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18390/",
+   "source": "Save the Children",
+   "score": 45,
+   "track": "project_management",
+   "why": [
+    "coordinator",
+    "monitoring",
+    "+specialist"
+   ],
+   "deadline": "2026-12-14",
+   "status": "OK",
+   "reason": "no blocker found in the text",
+   "snippet": "Bangladesh Save the Children invites applications for the above-mentioned position. We are committed to equal employment opportunities, regardless of gender, sexual orientation, race, colour, ethnic origin, nationality, disability, age, or beliefs and religion. We are committed to diversifying our s",
+   "first_seen": "2026-12-07",
+   "stale": true
+  },
+  {
    "title": "Data Entry Officer",
    "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18119/",
    "source": "Save the Children",
@@ -1288,7 +1055,7 @@
    "reason": "no blocker found in the text",
    "snippet": "South Sudan TITLE: Data Officer - Education for All (EfA) Project TEAM/PROGRAMME : Education for All South Sudan (EFASS) LOCATION: Torit with frequent travel to Magwi county GRADE : 4 CONTRACT LENGTH: One Year with possibilities of extension based on performance. CHILD SAFEGUARDING: Level 3: the rol",
    "first_seen": "2026-12-08",
-   "stale": false
+   "stale": true
   },
   {
    "title": "Senior Project Associate",
@@ -1326,40 +1093,6 @@
    "reason": "no blocker found in the text",
    "snippet": "Durban, South Africa Introduction Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration for the benefi",
    "first_seen": "2026-12-04",
-   "stale": false
-  },
-  {
-   "title": "CONSTRUCTION TECHNICIAN",
-   "link": "https://careers.un.org/jobSearchDescription/289864?language=en",
-   "source": "UN Careers",
-   "score": 40,
-   "track": "construction",
-   "why": [
-    "construction",
-    "contractor"
-   ],
-   "deadline": "2026-12-12",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Level : CON Job ID : 289864 Job Network : Job Family : PST Department/Office : United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) Duty Station : ABYEI Staffing Exercise : undefined Recruitment Type : Individual Contractor Posted Date : 12/06/2026 00:00:00 AM (Ne",
-   "first_seen": "2026-12-06",
-   "stale": false
-  },
-  {
-   "title": "QUANTITY SURVEYOR/ CAD DRAFTSMAN",
-   "link": "https://careers.un.org/jobSearchDescription/289876?language=en",
-   "source": "UN Careers",
-   "score": 40,
-   "track": "construction",
-   "why": [
-    "surveyor",
-    "contractor"
-   ],
-   "deadline": "2026-12-12",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Level : CON Job ID : 289876 Job Network : Job Family : PST Department/Office : United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) Duty Station : ABYEI Staffing Exercise : undefined Recruitment Type : Individual Contractor Posted Date : 12/06/2026 00:00:00 AM (Ne",
-   "first_seen": "2026-12-06",
    "stale": false
   },
   {
@@ -1445,7 +1178,7 @@
    "reason": "no blocker found in the text",
    "snippet": "Tanzania, United Republic of ROLE PURPOSE Save the Children Tanzania, with funding from the Hilton Foundation, is implementing a three-year project to strengthen Early Childhood Development (ECD) systems and health services in Zanzibar for children aged 0–3 years and their caregivers. The Program Co",
    "first_seen": "2026-12-08",
-   "stale": false
+   "stale": true
   },
   {
    "title": "ASSOCIATE PROCUREMENT OFFICER",
@@ -1482,23 +1215,6 @@
    "stale": false
   },
   {
-   "title": "Call for proposal, Enterprise Innovation Challenge for Conservation, Livelihood Improvement and Governance in Northern Kenya.",
-   "link": "https://reliefweb.int/job/4242123/call-proposal-enterprise-innovation-challenge-conservation-livelihood-improvement-and-governance-northern-kenya",
-   "source": "ReliefWeb",
-   "score": 40,
-   "track": "architecture_heritage",
-   "why": [
-    "building",
-    "conservation"
-   ],
-   "deadline": "2026-12-31",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Country: Kenya Organization: International Union for Conservation of Nature Closing date: 31 Dec 2026 Terms of Reference for IUCN Consultancy Title: Call for proposal, Enterprise Innovation Challenge for Conservation, Livelihood Improvement and Governance in Northern Kenya. Objective of the Consulta",
-   "first_seen": "2026-12-10",
-   "stale": false
-  },
-  {
    "title": "Safeguards Specialist",
    "link": "https://reliefweb.int/job/4242344/safeguards-specialist",
    "source": "ReliefWeb",
@@ -1516,6 +1232,26 @@
    "reason": "no blocker found in the text",
    "snippet": "Country: Philippines Organization: DT Global Closing date: 2 Jan 2027 Program Background The Education Quality for Inclusive Prosperity (EQUIP) is a new Australian-funded program, implemented in the Philippines. EQUIP supports the Philippine Government’s efforts to strengthen senior secondary school",
    "first_seen": "2026-12-12",
+   "stale": false
+  },
+  {
+   "title": "Nigeria Senior Field Director",
+   "link": "https://reliefweb.int/job/4242454/nigeria-senior-field-director",
+   "source": "ReliefWeb",
+   "score": 40,
+   "track": "construction",
+   "why": [
+    "building",
+    "infrastructure",
+    "project management",
+    "+senior",
+    "+specialist"
+   ],
+   "deadline": "2027-03-03",
+   "status": "OK",
+   "reason": "no blocker found in the text",
+   "snippet": "Country: Nigeria Organization: One Acre Fund Closing date: 3 Mar 2027 About One Acre Fund Founded in 2006, One Acre Fund equips 5.5 million smallholder farmers to make their farms more productive. Across nine countries that together are home to two-thirds of Africa's farmers, we provide high-quality",
+   "first_seen": "2026-12-13",
    "stale": false
   },
   {
@@ -1553,23 +1289,6 @@
    "stale": false
   },
   {
-   "title": "Senior Education and Child Protection Programme Manager",
-   "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18309/",
-   "source": "Save the Children",
-   "score": 35,
-   "track": "project_management",
-   "why": [
-    "programme manager",
-    "+senior"
-   ],
-   "deadline": "2026-12-16",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "DR Congo-Kinshasa OBJECTIF DU RÔLE : Le/La Senior Education and Child Protection Programme Manager assure le leadership stratégique, technique et opérationnel de des portefeuilles des projets ECW, Norad basés Ituri ainsi que tout autre projet Education en cours ou futur. Il/elle est responsable de l",
-   "first_seen": "2026-12-08",
-   "stale": false
-  },
-  {
    "title": "Data Engineer, Rio de Janeiro Mayors Challenge (Office Based) [Open to internal and external applicants]",
    "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38037/",
    "source": "UNDP",
@@ -1585,6 +1304,23 @@
    "snippet": "Rio de Janeiro, Brazil Tiered Approach Em linha com o compromisso de preservar a capacidade institucional e apoiar o pessoal já presente na Organização, a maioria das vagas do PNUD/UNCDF/UNV é publicada utilizando um processo de candidatura em camadas, no qual: • Tier 0: Funcionários internacionais ",
    "first_seen": "2026-12-02",
    "stale": false
+  },
+  {
+   "title": "Senior Education and Child Protection Programme Manager",
+   "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18309/",
+   "source": "Save the Children",
+   "score": 35,
+   "track": "project_management",
+   "why": [
+    "programme manager",
+    "+senior"
+   ],
+   "deadline": "2026-12-16",
+   "status": "OK",
+   "reason": "no blocker found in the text",
+   "snippet": "DR Congo-Kinshasa OBJECTIF DU RÔLE : Le/La Senior Education and Child Protection Programme Manager assure le leadership stratégique, technique et opérationnel de des portefeuilles des projets ECW, Norad basés Ituri ainsi que tout autre projet Education en cours ou futur. Il/elle est responsable de l",
+   "first_seen": "2026-12-08",
+   "stale": true
   },
   {
    "title": "International Consultant (Monitoring & Evaluation Specialist)",
@@ -2179,29 +1915,6 @@
    "stale": false
   },
   {
-   "title": "District Health Coordinator-LDSC",
-   "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/15319/",
-   "source": "Save the Children",
-   "score": 80,
-   "track": "project_management",
-   "why": [
-    "building",
-    "construction",
-    "rehabilitation",
-    "coordinator",
-    "implementation",
-    "monitoring",
-    "planning",
-    "project manager"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "Sierra Leone TITLE: District Health Coordinator PROJECT/PROGRAMME: Integrated MNH + Child Health + Nutrition Project LOCATION: Port Loko CONTRACT LENGTH: 4 Months with possibility of extension GRADE : 4 CHILD SAFEGUARDING: The responsibilities of this post may require the post holder to have regular",
-   "first_seen": "2026-11-09",
-   "stale": false
-  },
-  {
    "title": "Operations Manager (P-3), Fixed Term, #00139396, Tunis, Tunisia, Middle East & North Africa Reg (MENAR)",
    "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597415",
    "source": "UNICEF",
@@ -2333,7 +2046,7 @@
    "stale": false
   },
   {
-   "title": "New job: – Civil / Construction Management Engineer CTG - Committed To Good Port-au-Prince Senior - Senior level",
+   "title": "– Civil / Construction Management Engineer CTG - Committed To Good Port-au-Prince Senior - Senior level",
    "link": "https://www.impactpool.org/jobs/1252683",
    "source": "Impactpool",
    "score": 65,
@@ -2369,7 +2082,7 @@
    "stale": false
   },
   {
-   "title": "New job: – Civil Engineer – Earthquake / Seismic Engineering and Infrastructure CTG - Committed To Good Port-au-Prince Senior - Senior level",
+   "title": "– Civil Engineer – Earthquake / Seismic Engineering and Infrastructure CTG - Committed To Good Port-au-Prince Senior - Senior level",
    "link": "https://www.impactpool.org/jobs/1252684",
    "source": "Impactpool",
    "score": 65,
@@ -2384,6 +2097,24 @@
    "reason": "deadline not found - open the vacancy",
    "snippet": "",
    "first_seen": "2026-12-12",
+   "stale": false
+  },
+  {
+   "title": "Senior Coordinator - BER (Building Extension & Renovation) Programme Interpol Lyon 3",
+   "link": "https://www.impactpool.org/jobs/1250523",
+   "source": "Impactpool",
+   "score": 65,
+   "track": "construction",
+   "why": [
+    "building",
+    "coordinator",
+    "+senior"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-12-13",
    "stale": false
   },
   {
@@ -2470,7 +2201,7 @@
    "stale": false
   },
   {
-   "title": "SWI (shelter, WASH and Infrastructure) Field Casual Worker*3 DRC - Danish Refugee Council Hama Junior - Junior level",
+   "title": "Closing tomorrow: SWI (shelter, WASH and Infrastructure) Field Casual Worker*3 DRC - Danish Refugee Council Hama Junior - Junior level",
    "link": "https://www.impactpool.org/jobs/1251850",
    "source": "Impactpool",
    "score": 60,
@@ -2487,7 +2218,24 @@
    "stale": false
   },
   {
-   "title": "Closing tomorrow: Site Engineer- Limited Duration Contract (LDC)- Area Office Jerusalem- For Internal & External Candidates- Project Funded- Grade UNRWA - United Nations Relief and Works Agency for Pa",
+   "title": "Closing today: Site Engineer- Limited Duration Contract (LDC)- Area Office Hebron-for roster purposes -For Internal & External Candidates- Project Funded- Grade UNRWA - United Nations Relief and Works",
+   "link": "https://www.impactpool.org/jobs/1250719",
+   "source": "Impactpool",
+   "score": 60,
+   "track": "construction",
+   "why": [
+    "site engineer",
+    "works"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-12-01",
+   "stale": false
+  },
+  {
+   "title": "Closing today: Site Engineer- Limited Duration Contract (LDC)- Area Office Jerusalem- For Internal & External Candidates- Project Funded- Grade UNRWA - United Nations Relief and Works Agency for Pales",
    "link": "https://www.impactpool.org/jobs/1250724",
    "source": "Impactpool",
    "score": 60,
@@ -2521,7 +2269,7 @@
    "stale": false
   },
   {
-   "title": "Civil/Structural Engineer FAO - Food and Agriculture Organization of the United Nations Multiple locations Consultant - Contractors Agreement - Consultancy",
+   "title": "Closing tomorrow: Civil/Structural Engineer FAO - Food and Agriculture Organization of the United Nations Multiple locations Consultant - Contractors Agreement - Consultancy",
    "link": "https://www.impactpool.org/jobs/1250727",
    "source": "Impactpool",
    "score": 60,
@@ -2535,23 +2283,6 @@
    "reason": "deadline not found - open the vacancy",
    "snippet": "",
    "first_seen": "2026-12-01",
-   "stale": false
-  },
-  {
-   "title": "Field Monitoring Engineer CTG - Committed To Good Ukraine Mid - Mid level",
-   "link": "https://www.impactpool.org/jobs/1207655",
-   "source": "Impactpool",
-   "score": 60,
-   "track": "construction",
-   "why": [
-    "engineer",
-    "monitoring"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-11-22",
    "stale": false
   },
   {
@@ -2569,6 +2300,23 @@
    "reason": "deadline not found - open the vacancy",
    "snippet": "",
    "first_seen": "2026-12-07",
+   "stale": false
+  },
+  {
+   "title": "Field Monitoring Engineer CTG - Committed To Good Ukraine Mid - Mid level",
+   "link": "https://www.impactpool.org/jobs/1207655",
+   "source": "Impactpool",
+   "score": 60,
+   "track": "construction",
+   "why": [
+    "engineer",
+    "monitoring"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-11-22",
    "stale": false
   },
   {
@@ -2817,27 +2565,6 @@
    "reason": "deadline not found - open the vacancy",
    "snippet": "L’UNICEF œuvre dans plus de 190 pays et territoires pour sauver la vie des enfants, défendre leurs droits et les aider à réaliser pleinement leur potentiel dès la petite enfance et jusqu’à la fin de l’adolescence. À l’UNICEF, nous sommes engagés, passionnés et fiers de ce que nous faisons, et ce tan",
    "first_seen": "2026-12-02",
-   "stale": false
-  },
-  {
-   "title": "Chief Education (P-4), FT, #10430, Accra, Ghana-WCAR",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597279",
-   "source": "UNICEF",
-   "score": 60,
-   "track": "construction",
-   "why": [
-    "building",
-    "quality control",
-    "works",
-    "monitoring",
-    "planning",
-    "+p-4"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-12-12",
    "stale": false
   },
   {
@@ -3173,6 +2900,27 @@
    "reason": "deadline not found - open the vacancy",
    "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
    "first_seen": "2026-11-26",
+   "stale": false
+  },
+  {
+   "title": "Consultant for 2027 Africa Strategy Workplan, UNICEF Global Programme Division (GPD) – Economic & Social Policy, Addis Ababa, Ethiopia, 2 months (remote) #597524",
+   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597524",
+   "source": "UNICEF",
+   "score": 50,
+   "track": "project_management",
+   "why": [
+    "works",
+    "implementation",
+    "planning",
+    "project management",
+    "+remote",
+    "+senior"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
+   "first_seen": "2026-12-13",
    "stale": false
   },
   {
@@ -3855,7 +3603,7 @@
    "stale": false
   },
   {
-   "title": "Construction Manager - Mauritania The HALO Trust Mauritania Senior - Senior level",
+   "title": "Closing tomorrow: Construction Manager - Mauritania The HALO Trust Mauritania Senior - Senior level",
    "link": "https://www.impactpool.org/jobs/1249507",
    "source": "Impactpool",
    "score": 35,
@@ -4050,25 +3798,6 @@
    "stale": false
   },
   {
-   "title": "Re-advertisement:Education Data Consultant,Suva,Fiji, 13 Months, Remotely with Travel (Open For Both International & National Candidates) Req#596147",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/596147",
-   "source": "UNICEF",
-   "score": 35,
-   "track": "project_management",
-   "why": [
-    "works",
-    "monitoring",
-    "planning",
-    "+remote"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "************************************************************************************ Contract Duration: 13 Months Working arrangement: HomeBased ************************************************************************************ UNICEF works in over 190 countries and territories to save children’s ",
-   "first_seen": "2026-12-08",
-   "stale": false
-  },
-  {
    "title": "Child Protection Coordination Consultant (Global Support Hub), EMOPS – GCCS – Child Protection, Rome, Italy - Remote with travel, 7.5 months, International",
    "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597401",
    "source": "UNICEF",
@@ -4164,7 +3893,7 @@
    "stale": false
   },
   {
-   "title": "Closing today: CONSTRUCTION TECHNICIAN UNISFA - United Nations Interim Security Force for Abyei Abyei CON",
+   "title": "Job is closed: CONSTRUCTION TECHNICIAN UNISFA - United Nations Interim Security Force for Abyei Abyei CON",
    "link": "https://www.impactpool.org/jobs/1251798",
    "source": "Impactpool",
    "score": 30,
@@ -4180,23 +3909,7 @@
    "stale": false
   },
   {
-   "title": "Closing tomorrow: Site Engineer- Limited Duration Contract (LDC)- Area Office Hebron-for roster purposes -For Internal & External Candidates- Project Funded- Grade UNRWA - United Nations Relief and Wo",
-   "link": "https://www.impactpool.org/jobs/1250719",
-   "source": "Impactpool",
-   "score": 30,
-   "track": "construction",
-   "why": [
-    "site engineer"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-01",
-   "stale": false
-  },
-  {
-   "title": "Closing today: QUANTITY SURVEYOR/ CAD DRAFTSMAN UNISFA - United Nations Interim Security Force for Abyei Abyei CON",
+   "title": "Job is closed: QUANTITY SURVEYOR/ CAD DRAFTSMAN UNISFA - United Nations Interim Security Force for Abyei Abyei CON",
    "link": "https://www.impactpool.org/jobs/1251802",
    "source": "Impactpool",
    "score": 30,
@@ -4228,7 +3941,7 @@
    "stale": false
   },
   {
-   "title": "Closing tomorrow: Programme Associate (Engineer) SSA6 WFP - World Food Programme Bishkek SSA6",
+   "title": "Closing today: Programme Associate (Engineer) SSA6 WFP - World Food Programme Bishkek SSA6",
    "link": "https://www.impactpool.org/jobs/1251185",
    "source": "Impactpool",
    "score": 30,
@@ -4292,23 +4005,7 @@
    "stale": false
   },
   {
-   "title": "Operations Officer (Civil Engineer) CDB - Caribbean Development Bank Barbados 20",
-   "link": "https://www.impactpool.org/jobs/1252583",
-   "source": "Impactpool",
-   "score": 30,
-   "track": "construction",
-   "why": [
-    "civil engineer"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-10",
-   "stale": false
-  },
-  {
-   "title": "Closing today: Consultant Type A: WASH Field Engineer IOM - International Organization for Migration Chuuk UG - Ungraded",
+   "title": "Job is closed: Consultant Type A: WASH Field Engineer IOM - International Organization for Migration Chuuk UG - Ungraded",
    "link": "https://www.impactpool.org/jobs/1251753",
    "source": "Impactpool",
    "score": 30,
@@ -4598,22 +4295,6 @@
    "stale": false
   },
   {
-   "title": "Appel à candidatures pour opportunités futures: Project Manager",
-   "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/15537/",
-   "source": "Save the Children",
-   "score": 30,
-   "track": "project_management",
-   "why": [
-    "project manager"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "Haiti Opportunité future : Postulez dès maintenant ! TITRE : Gestionnaire de Projet (Project Manager) LOCATION : Haiti (avec des déplacements dans les zones de projets) TYPE DE CONTRAT : CDD (Contrat à durée déterminée) APPEL A CANDIDATURE : Cette publication est un appel à candidature pour la const",
-   "first_seen": "2026-11-09",
-   "stale": false
-  },
-  {
    "title": "Construction Engineer (NO-2), TA (7 months), #139597, Bujumbura, Burundi-ESAR (Open to Burundi Nationals Only)",
    "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597389",
    "source": "UNICEF",
@@ -4655,52 +4336,6 @@
    "reason": "local/national post outside BiH",
    "snippet": "This is a re-advertisement, candidates who have already applied do not need to re-apply. UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, pas",
    "first_seen": "2026-12-08",
-   "stale": false
-  },
-  {
-   "title": "National Consultant for Climate-Resilient Sanitation and Environmental Health Module Development, WASH Section, Freetown, Sierra Leone, Remote work",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597062",
-   "source": "UNICEF",
-   "score": 85,
-   "track": "construction",
-   "why": [
-    "building",
-    "construction",
-    "infrastructure",
-    "works",
-    "architecture",
-    "planning",
-    "sanitation infrastructure",
-    "facilities"
-   ],
-   "deadline": "",
-   "status": "INELIGIBLE",
-   "reason": "local/national post outside BiH",
-   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-12-04",
-   "stale": false
-  },
-  {
-   "title": "National Consultant for Community Water Supply Operation and Maintenance (O&M) Module Development, WASH Section, Freetown, Sierra Leone, Remote work",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597020",
-   "source": "UNICEF",
-   "score": 85,
-   "track": "wash_infrastructure",
-   "why": [
-    "construction",
-    "infrastructure",
-    "works",
-    "monitoring",
-    "supply",
-    "water supply",
-    "solar",
-    "wash infrastructure"
-   ],
-   "deadline": "",
-   "status": "INELIGIBLE",
-   "reason": "local/national post outside BiH",
-   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-12-04",
    "stale": false
   },
   {
@@ -4911,6 +4546,25 @@
    "reason": "local/national post outside BiH",
    "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
    "first_seen": "2026-12-04",
+   "stale": false
+  },
+  {
+   "title": "Senior Renewable Energy Engineer",
+   "link": "https://careers.un.org/jobSearchDescription/289214?language=en",
+   "source": "UN Careers",
+   "score": 55,
+   "track": "construction",
+   "why": [
+    "engineer",
+    "works",
+    "supply",
+    "+senior"
+   ],
+   "deadline": "2026-12-12",
+   "status": "INELIGIBLE",
+   "reason": "deadline passed",
+   "snippet": "Level : Job ID : 289214 Job Network : Logistics, Transportation and Supply Chain Job Family : Engineering Department/Office : United Nations Relief and Works Agency (UNRWA) Duty Station : HQ Amman Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 11/29/202",
+   "first_seen": "2026-11-29",
    "stale": false
   },
   {
@@ -5216,6 +4870,40 @@
    "stale": false
   },
   {
+   "title": "CONSTRUCTION TECHNICIAN",
+   "link": "https://careers.un.org/jobSearchDescription/289864?language=en",
+   "source": "UN Careers",
+   "score": 40,
+   "track": "construction",
+   "why": [
+    "construction",
+    "contractor"
+   ],
+   "deadline": "2026-12-12",
+   "status": "INELIGIBLE",
+   "reason": "deadline passed",
+   "snippet": "Level : CON Job ID : 289864 Job Network : Job Family : PST Department/Office : United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) Duty Station : ABYEI Staffing Exercise : undefined Recruitment Type : Individual Contractor Posted Date : 12/06/2026 00:00:00 AM (Ne",
+   "first_seen": "2026-12-06",
+   "stale": false
+  },
+  {
+   "title": "QUANTITY SURVEYOR/ CAD DRAFTSMAN",
+   "link": "https://careers.un.org/jobSearchDescription/289876?language=en",
+   "source": "UN Careers",
+   "score": 40,
+   "track": "construction",
+   "why": [
+    "surveyor",
+    "contractor"
+   ],
+   "deadline": "2026-12-12",
+   "status": "INELIGIBLE",
+   "reason": "deadline passed",
+   "snippet": "Level : CON Job ID : 289876 Job Network : Job Family : PST Department/Office : United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) Duty Station : ABYEI Staffing Exercise : undefined Recruitment Type : Individual Contractor Posted Date : 12/06/2026 00:00:00 AM (Ne",
+   "first_seen": "2026-12-06",
+   "stale": false
+  },
+  {
    "title": "Facilities Management Assistant",
    "link": "https://careers.un.org/jobSearchDescription/289330?language=en",
    "source": "UN Careers",
@@ -5328,7 +5016,7 @@
    "stale": false
   },
   {
-   "title": "Closing tomorrow: Senior Shelter Assistant UNHCR - United Nations High Commissioner for Refugees Dnipro | Budapest | Odessa | Kyiv | Kharkiv | Lviv GS-5/GS-6, General Service - No need for Higher Educ",
+   "title": "Closing today: Senior Shelter Assistant UNHCR - United Nations High Commissioner for Refugees Dnipro | Budapest | Odessa | Kyiv | Kharkiv | Lviv GS-5/GS-6, General Service - No need for Higher Educati",
    "link": "https://www.impactpool.org/jobs/1251830",
    "source": "Impactpool",
    "score": 35,
@@ -5525,24 +5213,6 @@
    "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
    "first_seen": "2026-11-27",
    "stale": false
-  },
-  {
-   "title": "ONLY National Consultant- Mapping and Assessment of the Alternative Care System and Development of a National Childcare Reform Strategy in Nepal, Child Protection, 9.3 months, Home based with travel",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597251",
-   "source": "UNICEF",
-   "score": 30,
-   "track": "project_management",
-   "why": [
-    "works",
-    "implementation",
-    "monitoring"
-   ],
-   "deadline": "",
-   "status": "INELIGIBLE",
-   "reason": "local/national post outside BiH",
-   "snippet": "Contract Duration – 9.3 months Working arrangement: Home Based with travel UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and p",
-   "first_seen": "2026-11-27",
-   "stale": false
   }
  ],
  "sources": {
@@ -5558,15 +5228,23 @@
    "status": "OK",
    "items": 20,
    "matches": 16,
-   "last_ok": "2026-12-12 09:34 UTC",
+   "last_ok": "2026-12-13 04:26 UTC",
    "detail": "https://reliefweb.int/jobs/rss.xml?search=construction%20OR%20engineer%20OR%20infrastructure%20OR%20rehabilitation%20OR%20shelter",
    "manual": "https://reliefweb.int/jobs"
+  },
+  "Save the Children": {
+   "status": "FAIL",
+   "items": 0,
+   "matches": 0,
+   "last_ok": "2026-12-12 09:34 UTC",
+   "detail": "HTTPError: HTTP Error 302: Moved Temporarily",
+   "manual": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs"
   },
   "Impactpool": {
    "status": "OK",
    "items": 40,
    "matches": 29,
-   "last_ok": "2026-12-12 09:34 UTC",
+   "last_ok": "2026-12-13 04:26 UTC",
    "detail": "https://www.impactpool.org/search?q=construction",
    "manual": "https://www.impactpool.org/search?q=construction%20engineer"
   },
@@ -5574,15 +5252,15 @@
    "status": "OK",
    "items": 20,
    "matches": 9,
-   "last_ok": "2026-12-12 09:34 UTC",
+   "last_ok": "2026-12-13 04:26 UTC",
    "detail": "https://careers.unops.org/careersmarketplace/SearchJobs/feed/?listFilterMode=1&jobRecordsPerPage=200",
    "manual": "https://careers.unops.org/"
   },
   "UNICEF": {
    "status": "OK",
-   "items": 210,
-   "matches": 147,
-   "last_ok": "2026-12-12 09:34 UTC",
+   "items": 206,
+   "matches": 143,
+   "last_ok": "2026-12-13 04:26 UTC",
    "detail": "https://careers.pageuppeople.com/671/cw/en/rss",
    "manual": "https://jobs.unicef.org/en-us/listing/"
   },
@@ -5590,31 +5268,23 @@
    "status": "OK",
    "items": 432,
    "matches": 26,
-   "last_ok": "2026-12-12 09:34 UTC",
+   "last_ok": "2026-12-13 04:26 UTC",
    "detail": "https://careers.un.org/jobfeed",
    "manual": "https://careers.un.org/jobopenings?language=en"
   },
-  "Save the Children": {
-   "status": "OK",
-   "items": 78,
-   "matches": 25,
-   "last_ok": "2026-12-12 09:34 UTC",
-   "detail": "hcri.fa.em2.oraclecloud.com",
-   "manual": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs"
-  },
   "IOM": {
    "status": "OK",
-   "items": 183,
-   "matches": 19,
-   "last_ok": "2026-12-12 09:34 UTC",
+   "items": 177,
+   "matches": 17,
+   "last_ok": "2026-12-13 04:26 UTC",
    "detail": "fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com",
    "manual": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs"
   },
   "UNDP": {
    "status": "OK",
-   "items": 102,
+   "items": 101,
    "matches": 13,
-   "last_ok": "2026-12-12 09:34 UTC",
+   "last_ok": "2026-12-13 04:26 UTC",
    "detail": "estm.fa.em2.oraclecloud.com",
    "manual": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs"
   }
