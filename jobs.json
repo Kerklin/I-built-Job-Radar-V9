@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 23:06 UTC",
+ "updated": "2026-12-23 05:59 UTC",
  "jobs": [
   {
    "title": "Project Coordinator - Digital [Open to internal and external candidates]",
@@ -114,52 +114,6 @@
    "reason": "no blocker found in the text",
    "snippet": "Podgorica, Montenegro Tiered Approach In line with the commitment to safeguard capacity and support personnel already in the Organization, a majority of UNDP UNCDF/UNV vacancies are advertised using a tiered application process whereby: Tier 0 : UNDP/UNCDF/UNV IP staff holding permanent (PA) and fix",
    "first_seen": "2026-12-22",
-   "stale": false
-  },
-  {
-   "title": "Project Manager [Open to internal and external applicants]",
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38410/",
-   "source": "UNDP",
-   "score": 85,
-   "track": "project_management",
-   "why": [
-    "project manager",
-    "implementation",
-    "monitoring",
-    "project management",
-    "contracts",
-    "procurement",
-    "maintenance",
-    "+specialist"
-   ],
-   "deadline": "2026-12-23",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Tbilisi, Georgia Tiered Approach In line with the commitment to safeguard capacity and support personnel already in the Organization, a majority of UNDP UNCDF/UNV vacancies are advertised using a tiered application process whereby: Tier 0 : UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-te",
-   "first_seen": "2026-12-15",
-   "stale": false
-  },
-  {
-   "title": "Programme Budget Management and Monitoring Analyst [Open to Tier 0, 1 & 2 applicants]",
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38608/",
-   "source": "UNDP",
-   "score": 85,
-   "track": "project_management",
-   "why": [
-    "building",
-    "monitoring",
-    "implementation",
-    "planning",
-    "programme manager",
-    "project manager",
-    "contracts",
-    "procurement"
-   ],
-   "deadline": "2026-12-23",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Bangkok, Thailand Tiered Approach In line with the commitment to safeguard capacity and support personnel already in the Organization, a majority of UNDP UNCDF/UNV vacancies are advertised using a tiered application process whereby: Tier 0 : UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-t",
-   "first_seen": "2026-12-15",
    "stale": false
   },
   {
@@ -345,6 +299,29 @@
    "stale": false
   },
   {
+   "title": "Monitoring, Evaluation Accountability and Learning (MEAL) Analyst  [Open to Tier 0, 1 & 2 applicants]",
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38720/",
+   "source": "UNDP",
+   "score": 85,
+   "track": "project_management",
+   "why": [
+    "building",
+    "works",
+    "monitoring",
+    "implementation",
+    "planning",
+    "project management",
+    "contracts",
+    "+specialist"
+   ],
+   "deadline": "2026-12-30",
+   "status": "OK",
+   "reason": "no blocker found in the text",
+   "snippet": "Baghdad, Iraq Tiered Approach In line with the commitment to safeguard capacity and support personnel already in the Organization, a majority of UNDP UNCDF/UNV vacancies are advertised using a tiered application process whereby: Tier 0 : UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term ",
+   "first_seen": "2026-12-23",
+   "stale": false
+  },
+  {
    "title": "SGP National Coordinator (Nationals Only) (Open to Tier 1 & 2 applicants)",
    "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38703/",
    "source": "UNDP",
@@ -460,6 +437,52 @@
    "stale": false
   },
   {
+   "title": "Senior Field Operations Associate (Site Development)",
+   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24717/",
+   "source": "IOM",
+   "score": 85,
+   "track": "construction",
+   "why": [
+    "construction",
+    "engineer",
+    "infrastructure",
+    "rehabilitation",
+    "works",
+    "architecture",
+    "coordinator",
+    "implementation"
+   ],
+   "deadline": "2027-01-05",
+   "status": "OK",
+   "reason": "no blocker found in the text",
+   "snippet": "Cox's Bazar, Bangladesh Site Development is an operational programme of the Site Management & Site Development Unit of IOM Cox’s Bazar, Bangladesh. The programme is integral to the Rohingya Refugee Crisis Response. Site Development programme activities include site planning and implementation of Dis",
+   "first_seen": "2026-12-23",
+   "stale": false
+  },
+  {
+   "title": "Field Operations Assistant (Site Development)",
+   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24718/",
+   "source": "IOM",
+   "score": 85,
+   "track": "construction",
+   "why": [
+    "boq",
+    "building",
+    "construction",
+    "infrastructure",
+    "rehabilitation",
+    "works",
+    "coordinator",
+    "implementation"
+   ],
+   "deadline": "2027-01-05",
+   "status": "OK",
+   "reason": "no blocker found in the text",
+   "snippet": "Cox's Bazar, Bangladesh Site Development is an operational unit of the Site Management and Site Development (SMSD) Programme in Cox’s Bazar, Bangladesh. The unit is integral to the Rohingya Refugee Response implemented by the International Organization for Migration (IOM) with funding from various i",
+   "first_seen": "2026-12-23",
+   "stale": false
+  },
+  {
    "title": "Project Manager [Open to internal and external applicants]",
    "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/37945/",
    "source": "UNDP",
@@ -546,29 +569,6 @@
    "status": "OK",
    "reason": "no blocker found in the text",
    "snippet": "Cox's Bazar, Bangladesh Infrastructure is an operational unit in IOM Cox’s Bazar, Bangladesh. The unit is integral to the Rohingya Refugee Response implemented by the International Organization for Migration (IOM) with funding from various international donors. Infrastructure Unit activities include",
-   "first_seen": "2026-12-22",
-   "stale": false
-  },
-  {
-   "title": "Protection Coordinator - Nigeria",
-   "link": "https://reliefweb.int/job/4243800/protection-coordinator-nigeria",
-   "source": "ReliefWeb",
-   "score": 80,
-   "track": "project_management",
-   "why": [
-    "construction",
-    "infrastructure",
-    "rehabilitation",
-    "coordinator",
-    "implementation",
-    "monitoring",
-    "planning",
-    "procurement"
-   ],
-   "deadline": "2026-12-30",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Country: Nigeria Organization: INTERSOS Closing date: 30 Dec 2026 INTERSOS is an independent humanitarian organization that assists the victims of natural disasters, armed conflicts and exclusion. Its activities are based on the principles of solidarity, justice, human dignity, equality of rights an",
    "first_seen": "2026-12-22",
    "stale": false
   },
@@ -682,6 +682,29 @@
    "stale": false
   },
   {
+   "title": "National Project Officer (WASH)",
+   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24677/",
+   "source": "IOM",
+   "score": 80,
+   "track": "construction",
+   "why": [
+    "boq",
+    "building",
+    "construction",
+    "infrastructure",
+    "works",
+    "monitoring",
+    "planning",
+    "programme manager"
+   ],
+   "deadline": "2027-01-05",
+   "status": "OK",
+   "reason": "no blocker found in the text",
+   "snippet": "Cox's Bazar, Bangladesh Under the direct supervision of the WASH Programme manager, the successful candidate will be responsible and accountable for overseeing Water Sanitation and Hygiene (WASH) infrastructure construction, technical guidance to field engineers and implementing partners (IP), parti",
+   "first_seen": "2026-12-23",
+   "stale": false
+  },
+  {
    "title": "Programme Analyst — Results-Based Management, and Monitoring & Evaluation (Open to Tier 0, 1 & 2 applicants)",
    "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38641/",
    "source": "UNDP",
@@ -743,29 +766,6 @@
    "reason": "no blocker found in the text",
    "snippet": "Kosovo TITLE: Geographical Coordinator Mitrovica North (50% LoE) TEAM / PROGRAMME: Programme Implementation LOCATION: Mitrovica North GRADE : 4 Post: National CHILD SAFEGUARDING: Level 3: the role holder will have contact with children and/or young people either frequently (e.g. once a week or more)",
    "first_seen": "2026-12-10",
-   "stale": false
-  },
-  {
-   "title": "Water Sanitation and Hygiene (WASH) Technical Support Consultant",
-   "link": "https://reliefweb.int/job/4243794/water-sanitation-and-hygiene-wash-technical-support-consultant",
-   "source": "ReliefWeb",
-   "score": 80,
-   "track": "construction",
-   "why": [
-    "building",
-    "infrastructure",
-    "rehabilitation",
-    "implementation",
-    "monitoring",
-    "procurement",
-    "supply",
-    "solar"
-   ],
-   "deadline": "2027-12-03",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Country: Ethiopia Organization: CTG (Committed To Good) Closing date: 3 Dec 2027 Overview of position Our client has established partnership agreements with the Government of Germany under the Regional WASH Programme for Refugees, IDPs and Host Communities in East Africa (R-WASH) , the Government of",
-   "first_seen": "2026-12-22",
    "stale": false
   },
   {
@@ -1113,6 +1113,25 @@
    "stale": false
   },
   {
+   "title": "CRM and Donor Development Coordinator",
+   "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18530/",
+   "source": "Save the Children",
+   "score": 60,
+   "track": "project_management",
+   "why": [
+    "building",
+    "coordinator",
+    "implementation",
+    "monitoring"
+   ],
+   "deadline": "2027-01-08",
+   "status": "OK",
+   "reason": "no blocker found in the text",
+   "snippet": "Indonesia CRM AND DONOR DEVELOPMENT COORDINATOR The CRM and Donor Development Coordinator is responsible for developing and leading strategies to maximize donor conversion, reactivation, appeal, and upgrade to support the sustainable growth of active Komunitas Pahlawan Anak (KPA) membership and recu",
+   "first_seen": "2026-12-23",
+   "stale": false
+  },
+  {
    "title": "Digital BRIDGE Coordinator",
    "link": "https://reliefweb.int/job/4244001/digital-bridge-coordinator",
    "source": "ReliefWeb",
@@ -1457,26 +1476,6 @@
    "stale": false
   },
   {
-   "title": "Country Director – Lebanon (International) – Re-advertisement",
-   "link": "https://reliefweb.int/job/4243797/country-director-lebanon-international-re-advertisement",
-   "source": "ReliefWeb",
-   "score": 45,
-   "track": "project_management",
-   "why": [
-    "infrastructure",
-    "implementation",
-    "monitoring",
-    "planning",
-    "+senior"
-   ],
-   "deadline": "2027-01-10",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Country: Lebanon Organization: Geneva Call Closing date: 10 Jan 2027 Department: Operations Duty Station: Beirut, Lebanon Contract Type: Full-time (100%) Contract duration: 1 year (renewable) Direct report: Director of Operations Grade: Country Director *Candidates who have previously applied for th",
-   "first_seen": "2026-12-22",
-   "stale": false
-  },
-  {
    "title": "HEAD OF RESIDENT COORDINATOR OFFICE",
    "link": "https://careers.un.org/jobSearchDescription/289186?language=en",
    "source": "UN Careers",
@@ -1621,6 +1620,25 @@
    "stale": false
   },
   {
+   "title": "Administration Officer - ARoB",
+   "link": "https://reliefweb.int/job/4244145/administration-officer-arob",
+   "source": "ReliefWeb",
+   "score": 40,
+   "track": "construction",
+   "why": [
+    "building",
+    "infrastructure",
+    "works",
+    "procurement"
+   ],
+   "deadline": "2027-01-08",
+   "status": "OK",
+   "reason": "no blocker found in the text",
+   "snippet": "Country: Papua New Guinea Organization: DT Global Closing date: 8 Jan 2027 Job Brief Open to PNG nationals. Preferably candidates based in Buka - ARoB Program Background DT Global has been engaged by the Australian Department of Foreign Affairs and Trade (DFAT) to manage the next phase of Australia’",
+   "first_seen": "2026-12-23",
+   "stale": false
+  },
+  {
    "title": "HEAD OF RESIDENT COORDINATOR OFFICE",
    "link": "https://careers.un.org/jobSearchDescription/288935?language=en",
    "source": "UN Careers",
@@ -1703,22 +1721,6 @@
    "reason": "no blocker found in the text",
    "snippet": "Level : CON Job ID : 290469 Job Network : Job Family : Environmental Affairs Department/Office : United Nations Environment Programme Duty Station : GENEVA Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/17/2026 00:00:00 AM (New York time) Deadline : 12/31/2026 23:59:59 ",
    "first_seen": "2026-12-18",
-   "stale": false
-  },
-  {
-   "title": "Individual Contractor on Document and Database Management",
-   "link": "https://careers.un.org/jobSearchDescription/289184?language=en",
-   "source": "UN Careers",
-   "score": 30,
-   "track": "construction",
-   "why": [
-    "contractor"
-   ],
-   "deadline": "2026-12-22",
-   "status": "OK",
-   "reason": "no blocker found in the text",
-   "snippet": "Level : CON Job ID : 289184 Job Network : Job Family : Administration Department/Office : Economic and Social Commission for Asia and the Pacific Duty Station : BANGKOK Staffing Exercise : undefined Recruitment Type : Individual Contractor Posted Date : 12/15/2026 00:00:00 AM (New York time) Deadlin",
-   "first_seen": "2026-12-16",
    "stale": false
   },
   {
@@ -1881,6 +1883,76 @@
    "reason": "no blocker found in the text",
    "snippet": "Level : CON Job ID : 290604 Job Network : Job Family : Administration Department/Office : Department of Safety and Security Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Individual Contractor Posted Date : 12/16/2026 00:00:00 AM (New York time) Deadline : 12/30/2026 23:59:",
    "first_seen": "2026-12-16",
+   "stale": false
+  },
+  {
+   "title": "Proceeds of Crime and International Cooperation - STA",
+   "link": "https://reliefweb.int/job/4244142/proceeds-crime-and-international-cooperation-sta",
+   "source": "ReliefWeb",
+   "score": 30,
+   "track": "construction",
+   "why": [
+    "building",
+    "infrastructure",
+    "works"
+   ],
+   "deadline": "2027-01-03",
+   "status": "OK",
+   "reason": "no blocker found in the text",
+   "snippet": "Country: Papua New Guinea Organization: DT Global Closing date: 3 Jan 2027 Job Brief Open to both suitably qualified international and PNG national candidates Program Background DT Global has been engaged by the Australian Department of Foreign Affairs and Trade (DFAT) to manage the next phase of Au",
+   "first_seen": "2026-12-23",
+   "stale": false
+  },
+  {
+   "title": "Protection Mainstreaming in Humanitarian Operations Consultant",
+   "link": "https://reliefweb.int/job/4244159/protection-mainstreaming-humanitarian-operations-consultant",
+   "source": "ReliefWeb",
+   "score": 30,
+   "track": "construction",
+   "why": [
+    "building",
+    "shelter",
+    "urban development"
+   ],
+   "deadline": "2027-01-06",
+   "status": "OK",
+   "reason": "no blocker found in the text",
+   "snippet": "Country: Philippines Organization: International Organization for Migration Closing date: 6 Jan 2027 Position Title : Protection Mainstreaming in Humanitarian Operations Consultant Duty Station : IOM Philippines Country Office (Manila) Classification: Consultant Type of Appointment: Consultancy Esti",
+   "first_seen": "2026-12-23",
+   "stale": false
+  },
+  {
+   "title": "Community Justice Adviser - ARoB",
+   "link": "https://reliefweb.int/job/4244141/community-justice-adviser-arob",
+   "source": "ReliefWeb",
+   "score": 30,
+   "track": "construction",
+   "why": [
+    "building",
+    "infrastructure",
+    "works"
+   ],
+   "deadline": "2027-01-07",
+   "status": "OK",
+   "reason": "no blocker found in the text",
+   "snippet": "Country: Papua New Guinea Organization: DT Global Closing date: 7 Jan 2027 Job Brief Open to both suitably qualified international and PNG national candidates Program Background DT Global has been engaged by the Australian Department of Foreign Affairs and Trade (DFAT) to manage the next phase of Au",
+   "first_seen": "2026-12-23",
+   "stale": false
+  },
+  {
+   "title": "Security Training Coordinator",
+   "link": "https://careers.un.org/jobSearchDescription/285265?language=en",
+   "source": "UN Careers",
+   "score": 30,
+   "track": "project_management",
+   "why": [
+    "coordinator"
+   ],
+   "deadline": "2027-01-09",
+   "status": "OK",
+   "reason": "no blocker found in the text",
+   "snippet": "Level : CON Job ID : 285265 Job Network : Job Family : Programme Management Department/Office : Department of Safety and Security Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/22/2026 00:00:00 AM (New York time) Deadline : 01/09/2027 23:59:59 PM",
+   "first_seen": "2026-12-23",
    "stale": false
   },
   {
@@ -4703,7 +4775,7 @@
    "stale": false
   },
   {
-   "title": "Projects Manager - Limited Duration Contract (LDC)- Area Office Jerusalem- For Internal & External Candidates- Project Funded- Grade G \"1\" UNRWA - United Nations Relief and Works Agency for Palestinia",
+   "title": "Closing tomorrow: Projects Manager - Limited Duration Contract (LDC)- Area Office Jerusalem- For Internal & External Candidates- Project Funded- Grade G \"1\" UNRWA - United Nations Relief and Works Age",
    "link": "https://www.impactpool.org/jobs/1252652",
    "source": "Impactpool",
    "score": 30,
@@ -5914,6 +5986,25 @@
    "stale": false
   },
   {
+   "title": "Senior Finance Officer",
+   "link": "https://reliefweb.int/job/4244144/senior-finance-officer",
+   "source": "ReliefWeb",
+   "score": 35,
+   "track": "construction",
+   "why": [
+    "building",
+    "infrastructure",
+    "supply",
+    "+senior"
+   ],
+   "deadline": "2027-01-08",
+   "status": "INELIGIBLE",
+   "reason": "New Guinean nationals only",
+   "snippet": "Country: Papua New Guinea Organization: DT Global Closing date: 8 Jan 2027 Job Brief This position is open to qualified Papua New Guinean nationals only. Program Background DT Global has been engaged by the Australian Department of Foreign Affairs and Trade (DFAT) to manage the next phase of Austral",
+   "first_seen": "2026-12-23",
+   "stale": false
+  },
+  {
    "title": "Budget Control Associate, (G-6), FT, #00139345, Manila, Philippines, APR",
    "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597767",
    "source": "UNICEF",
@@ -6163,15 +6254,15 @@
    "status": "OK",
    "items": 1,
    "matches": 1,
-   "last_ok": "2026-12-22 23:06 UTC",
+   "last_ok": "2026-12-23 05:59 UTC",
    "detail": "https://reliefweb.int/jobs/rss.xml?search=country.exact:%22Bosnia%20and%20Herzegovina%22%20OR%20country.exact:Serbia%20OR%20country.exact:Montenegro%20OR%20country.exact:Croatia",
    "manual": "https://reliefweb.int/jobs?search=country.exact:%22Bosnia%20and%20Herzegovina%22"
   },
   "ReliefWeb": {
    "status": "OK",
    "items": 20,
-   "matches": 15,
-   "last_ok": "2026-12-22 23:06 UTC",
+   "matches": 17,
+   "last_ok": "2026-12-23 05:59 UTC",
    "detail": "https://reliefweb.int/jobs/rss.xml?search=construction%20OR%20engineer%20OR%20infrastructure%20OR%20rehabilitation%20OR%20shelter",
    "manual": "https://reliefweb.int/jobs"
   },
@@ -6179,7 +6270,7 @@
    "status": "OK",
    "items": 40,
    "matches": 28,
-   "last_ok": "2026-12-22 23:06 UTC",
+   "last_ok": "2026-12-23 05:59 UTC",
    "detail": "https://www.impactpool.org/search?q=construction",
    "manual": "https://www.impactpool.org/search?q=construction%20engineer"
   },
@@ -6187,15 +6278,15 @@
    "status": "OK",
    "items": 20,
    "matches": 3,
-   "last_ok": "2026-12-22 23:06 UTC",
+   "last_ok": "2026-12-23 05:59 UTC",
    "detail": "https://careers.unops.org/careersmarketplace/SearchJobs/feed/?listFilterMode=1&jobRecordsPerPage=200",
    "manual": "https://careers.unops.org/"
   },
   "UN Careers": {
    "status": "OK",
-   "items": 494,
+   "items": 488,
    "matches": 30,
-   "last_ok": "2026-12-22 23:06 UTC",
+   "last_ok": "2026-12-23 05:59 UTC",
    "detail": "https://careers.un.org/jobfeed",
    "manual": "https://careers.un.org/jobopenings?language=en"
   },
@@ -6203,31 +6294,31 @@
    "status": "OK",
    "items": 221,
    "matches": 166,
-   "last_ok": "2026-12-22 23:06 UTC",
+   "last_ok": "2026-12-23 05:59 UTC",
    "detail": "https://careers.pageuppeople.com/671/cw/en/rss",
    "manual": "https://jobs.unicef.org/en-us/listing/"
   },
   "Save the Children": {
    "status": "OK",
-   "items": 78,
-   "matches": 14,
-   "last_ok": "2026-12-22 23:06 UTC",
+   "items": 81,
+   "matches": 15,
+   "last_ok": "2026-12-23 05:59 UTC",
    "detail": "hcri.fa.em2.oraclecloud.com",
    "manual": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs"
   },
   "IOM": {
    "status": "OK",
-   "items": 180,
-   "matches": 30,
-   "last_ok": "2026-12-22 23:06 UTC",
+   "items": 181,
+   "matches": 33,
+   "last_ok": "2026-12-23 05:59 UTC",
    "detail": "fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com",
    "manual": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs"
   },
   "UNDP": {
    "status": "OK",
-   "items": 136,
-   "matches": 23,
-   "last_ok": "2026-12-22 23:06 UTC",
+   "items": 128,
+   "matches": 22,
+   "last_ok": "2026-12-23 05:59 UTC",
    "detail": "estm.fa.em2.oraclecloud.com",
    "manual": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs"
   }
