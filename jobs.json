@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 05:59 UTC",
+ "updated": "2026-12-25 13:46 UTC",
  "jobs": [
   {
    "title": "SDG Integration Analyst",
@@ -2726,6 +2726,24 @@
    "stale": false
   },
   {
+   "title": "– Civil Engineer – Earthquake / Seismic Engineering and Infrastructure CTG - Committed To Good Port-au-Prince Senior - Senior level",
+   "link": "https://www.impactpool.org/jobs/1252684",
+   "source": "Impactpool",
+   "score": 65,
+   "track": "construction",
+   "why": [
+    "civil engineer",
+    "infrastructure",
+    "+senior"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-12-25",
+   "stale": false
+  },
+  {
    "title": "Shelter & Settlements and Infrastructure Advisor DRC - Danish Refugee Council Copenhagen Senior - Senior level",
    "link": "https://www.impactpool.org/jobs/1254474",
    "source": "Impactpool",
@@ -4791,35 +4809,19 @@
    "stale": false
   },
   {
-   "title": "Operations Officer (Civil Engineer) CDB - Caribbean Development Bank Barbados 20",
-   "link": "https://www.impactpool.org/jobs/1252583",
+   "title": "Electrical Project Engineer (EN-EL-CS-2026-187-GRAP) CERN - European Organization for Nuclear Research Geneva Mid",
+   "link": "https://www.impactpool.org/jobs/1251095",
    "source": "Impactpool",
    "score": 30,
    "track": "construction",
    "why": [
-    "civil engineer"
+    "engineer"
    ],
    "deadline": "",
    "status": "CHECK",
    "reason": "deadline not found - open the vacancy",
    "snippet": "",
-   "first_seen": "2026-12-24",
-   "stale": false
-  },
-  {
-   "title": "TEMPORARY POST - Civil Engineer- SOFCOM NATO - North Atlantic Treaty Organization Mons NATO Grade G17",
-   "link": "https://www.impactpool.org/jobs/1248079",
-   "source": "Impactpool",
-   "score": 30,
-   "track": "construction",
-   "why": [
-    "civil engineer"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-23",
+   "first_seen": "2026-12-25",
    "stale": false
   },
   {
@@ -6325,15 +6327,23 @@
    "status": "OK",
    "items": 1,
    "matches": 1,
-   "last_ok": "2026-12-25 05:59 UTC",
+   "last_ok": "2026-12-25 13:46 UTC",
    "detail": "https://reliefweb.int/jobs/rss.xml?search=country.exact:%22Bosnia%20and%20Herzegovina%22%20OR%20country.exact:Serbia%20OR%20country.exact:Montenegro%20OR%20country.exact:Croatia",
    "manual": "https://reliefweb.int/jobs?search=country.exact:%22Bosnia%20and%20Herzegovina%22"
+  },
+  "ReliefWeb": {
+   "status": "OK",
+   "items": 20,
+   "matches": 15,
+   "last_ok": "2026-12-25 13:46 UTC",
+   "detail": "https://reliefweb.int/jobs/rss.xml?search=construction%20OR%20engineer%20OR%20infrastructure%20OR%20rehabilitation%20OR%20shelter",
+   "manual": "https://reliefweb.int/jobs"
   },
   "Impactpool": {
    "status": "OK",
    "items": 40,
    "matches": 25,
-   "last_ok": "2026-12-25 05:59 UTC",
+   "last_ok": "2026-12-25 13:46 UTC",
    "detail": "https://www.impactpool.org/search?q=construction",
    "manual": "https://www.impactpool.org/search?q=construction%20engineer"
   },
@@ -6341,47 +6351,39 @@
    "status": "OK",
    "items": 20,
    "matches": 5,
-   "last_ok": "2026-12-25 05:59 UTC",
+   "last_ok": "2026-12-25 13:46 UTC",
    "detail": "https://careers.unops.org/careersmarketplace/SearchJobs/feed/?listFilterMode=1&jobRecordsPerPage=200",
    "manual": "https://careers.unops.org/"
-  },
-  "ReliefWeb": {
-   "status": "OK",
-   "items": 20,
-   "matches": 15,
-   "last_ok": "2026-12-25 05:59 UTC",
-   "detail": "https://reliefweb.int/jobs/rss.xml?search=construction%20OR%20engineer%20OR%20infrastructure%20OR%20rehabilitation%20OR%20shelter",
-   "manual": "https://reliefweb.int/jobs"
-  },
-  "UNICEF": {
-   "status": "OK",
-   "items": 214,
-   "matches": 162,
-   "last_ok": "2026-12-25 05:59 UTC",
-   "detail": "https://careers.pageuppeople.com/671/cw/en/rss",
-   "manual": "https://jobs.unicef.org/en-us/listing/"
   },
   "UN Careers": {
    "status": "OK",
    "items": 490,
    "matches": 33,
-   "last_ok": "2026-12-25 05:59 UTC",
+   "last_ok": "2026-12-25 13:46 UTC",
    "detail": "https://careers.un.org/jobfeed",
    "manual": "https://careers.un.org/jobopenings?language=en"
+  },
+  "UNICEF": {
+   "status": "OK",
+   "items": 214,
+   "matches": 162,
+   "last_ok": "2026-12-25 13:46 UTC",
+   "detail": "https://careers.pageuppeople.com/671/cw/en/rss",
+   "manual": "https://jobs.unicef.org/en-us/listing/"
   },
   "Save the Children": {
    "status": "OK",
    "items": 98,
    "matches": 19,
-   "last_ok": "2026-12-25 05:59 UTC",
+   "last_ok": "2026-12-25 13:46 UTC",
    "detail": "hcri.fa.em2.oraclecloud.com",
    "manual": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs"
   },
   "IOM": {
    "status": "OK",
-   "items": 191,
+   "items": 190,
    "matches": 40,
-   "last_ok": "2026-12-25 05:59 UTC",
+   "last_ok": "2026-12-25 13:46 UTC",
    "detail": "fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com",
    "manual": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs"
   },
@@ -6389,7 +6391,7 @@
    "status": "OK",
    "items": 125,
    "matches": 19,
-   "last_ok": "2026-12-25 05:59 UTC",
+   "last_ok": "2026-12-25 13:46 UTC",
    "detail": "estm.fa.em2.oraclecloud.com",
    "manual": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs"
   }
