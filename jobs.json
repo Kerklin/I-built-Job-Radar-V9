@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 05:44 UTC",
+ "updated": "2026-12-27 13:15 UTC",
  "jobs": [
   {
    "title": "SDG Integration Analyst",
@@ -1363,6 +1363,24 @@
    "stale": false
   },
   {
+   "title": "Project Associate (Capacity Building)",
+   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24774/",
+   "source": "IOM",
+   "score": 50,
+   "track": "construction",
+   "why": [
+    "building",
+    "implementation",
+    "programme manager"
+   ],
+   "deadline": "2027-01-09",
+   "status": "OK",
+   "reason": "no blocker found in the text",
+   "snippet": "Benghazi, Libya Introduction Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration for the benefit of ",
+   "first_seen": "2026-12-27",
+   "stale": false
+  },
+  {
    "title": "Procurement Officer (Head, Asia Procurement Hub)",
    "link": "https://careers.un.org/jobSearchDescription/290674?language=en",
    "source": "UN Careers",
@@ -2002,6 +2020,22 @@
    "reason": "no blocker found in the text",
    "snippet": "Level : CON Job ID : 285265 Job Network : Job Family : Programme Management Department/Office : Department of Safety and Security Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/22/2026 00:00:00 AM (New York time) Deadline : 01/09/2027 23:59:59 PM",
    "first_seen": "2026-12-23",
+   "stale": false
+  },
+  {
+   "title": "Area Child Rights, Policy, Advocacy and Campaigns (CPAC) Coordinator",
+   "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18150/",
+   "source": "Save the Children",
+   "score": 30,
+   "track": "project_management",
+   "why": [
+    "coordinator"
+   ],
+   "deadline": "2027-01-09",
+   "status": "OK",
+   "reason": "no blocker found in the text",
+   "snippet": "Somalia Title: Internal/External – Area Child Rights, Policy, Advocacy and Campaigns (CPAC) Coordinator (Only Female) Save the Children is the world's leading independent organization for children. We work more than 100 countries. We save children's lives; we fight for their rights; we help them ful",
+   "first_seen": "2026-12-27",
    "stale": false
   },
   {
@@ -4301,23 +4335,6 @@
    "stale": false
   },
   {
-   "title": "Capacity Building Specialist",
-   "link": "https://careers.unops.org/careersmarketplace/JobDetail/Capacity-Building-Specialist/5399",
-   "source": "UNOPS",
-   "score": 35,
-   "track": "construction",
-   "why": [
-    "building",
-    "+specialist"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-19",
-   "stale": false
-  },
-  {
    "title": "Senior Civil Engineering Project Manager (SCE-PPM-2026-239-LD) CERN - European Organization for Nuclear Research Geneva 6-7",
    "link": "https://www.impactpool.org/jobs/1251399",
    "source": "Impactpool",
@@ -4366,6 +4383,40 @@
    "reason": "deadline not found - open the vacancy",
    "snippet": "",
    "first_seen": "2026-12-26",
+   "stale": false
+  },
+  {
+   "title": "Senior Project Manager (m/f/d) Patrizia Foundation Thimphu | Jakar Consultant - Contractors Agreement - Consultancy",
+   "link": "https://www.impactpool.org/jobs/1255143",
+   "source": "Impactpool",
+   "score": 35,
+   "track": "project_management",
+   "why": [
+    "project manager",
+    "+senior"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-12-27",
+   "stale": false
+  },
+  {
+   "title": "Water Engineering Design and Contract Management Specialist UNHABITAT - United Nations Human Settlements Programme Kakuma CON",
+   "link": "https://www.impactpool.org/jobs/1255743",
+   "source": "Impactpool",
+   "score": 35,
+   "track": "procurement_contracts",
+   "why": [
+    "contract management",
+    "+specialist"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-12-27",
    "stale": false
   },
   {
@@ -4502,99 +4553,20 @@
    "stale": false
   },
   {
-   "title": "Lead Civil Engineer",
-   "link": "https://careers.unops.org/careersmarketplace/JobDetail/Lead-Civil-Engineer/5097",
+   "title": "Capacity Building Specialist",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/Capacity-Building-Specialist/5399",
    "source": "UNOPS",
-   "score": 30,
+   "score": 35,
    "track": "construction",
    "why": [
-    "civil engineer"
+    "building",
+    "+specialist"
    ],
    "deadline": "",
    "status": "CHECK",
    "reason": "deadline not found - open the vacancy",
    "snippet": "",
    "first_seen": "2026-12-19",
-   "stale": false
-  },
-  {
-   "title": "Advisor, Marine Pollution Monitoring",
-   "link": "https://careers.unops.org/careersmarketplace/JobDetail/Advisor-Marine-Pollution-Monitoring/5296",
-   "source": "UNOPS",
-   "score": 30,
-   "track": "project_management",
-   "why": [
-    "monitoring"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-24",
-   "stale": false
-  },
-  {
-   "title": "Monitoring, Evaluation and Learning Officer",
-   "link": "https://careers.unops.org/careersmarketplace/JobDetail/Monitoring-Evaluation-and-Learning-Officer/5209",
-   "source": "UNOPS",
-   "score": 30,
-   "track": "project_management",
-   "why": [
-    "monitoring"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-25",
-   "stale": false
-  },
-  {
-   "title": "Project Management Office (PMO) Analyst",
-   "link": "https://careers.unops.org/careersmarketplace/JobDetail/Project-Management-Office-PMO-Analyst/5485",
-   "source": "UNOPS",
-   "score": 30,
-   "track": "project_management",
-   "why": [
-    "project management"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-27",
-   "stale": false
-  },
-  {
-   "title": "– Civil Engineer QA / QC / OSH Compliance Officer CTG - Committed To Good Port-au-Prince Mid - Mid level",
-   "link": "https://www.impactpool.org/jobs/1255158",
-   "source": "Impactpool",
-   "score": 30,
-   "track": "construction",
-   "why": [
-    "civil engineer"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-22",
-   "stale": false
-  },
-  {
-   "title": "Job is closed: Site Engineer (Civil) UNOPS - United Nations Office for Project Services Lilongwe | Mzuzu | Blantyre | Salima ICS 08",
-   "link": "https://www.impactpool.org/jobs/1252027",
-   "source": "Impactpool",
-   "score": 30,
-   "track": "construction",
-   "why": [
-    "site engineer"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-08",
    "stale": false
   },
   {
@@ -4605,6 +4577,22 @@
    "track": "construction",
    "why": [
     "shelter"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-12-22",
+   "stale": false
+  },
+  {
+   "title": "– Civil Engineer QA / QC / OSH Compliance Officer CTG - Committed To Good Port-au-Prince Mid - Mid level",
+   "link": "https://www.impactpool.org/jobs/1255158",
+   "source": "Impactpool",
+   "score": 30,
+   "track": "construction",
+   "why": [
+    "civil engineer"
    ],
    "deadline": "",
    "status": "CHECK",
@@ -4691,38 +4679,6 @@
    "reason": "deadline not found - open the vacancy",
    "snippet": "",
    "first_seen": "2026-12-16",
-   "stale": false
-  },
-  {
-   "title": "TEMPORARY POST - Civil Engineer- SOFCOM NATO - North Atlantic Treaty Organization Mons NATO Grade G17",
-   "link": "https://www.impactpool.org/jobs/1248079",
-   "source": "Impactpool",
-   "score": 30,
-   "track": "construction",
-   "why": [
-    "civil engineer"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-26",
-   "stale": false
-  },
-  {
-   "title": "Operations Officer (Civil Engineer) CDB - Caribbean Development Bank Barbados 20",
-   "link": "https://www.impactpool.org/jobs/1252583",
-   "source": "Impactpool",
-   "score": 30,
-   "track": "construction",
-   "why": [
-    "civil engineer"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "",
-   "first_seen": "2026-12-26",
    "stale": false
   },
   {
@@ -4849,6 +4805,70 @@
    "reason": "deadline not found - open the vacancy",
    "snippet": "Contract Duration – 12.5 months Working arrangement: Office Based with trip UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and ",
    "first_seen": "2026-12-22",
+   "stale": false
+  },
+  {
+   "title": "Lead Civil Engineer",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/Lead-Civil-Engineer/5097",
+   "source": "UNOPS",
+   "score": 30,
+   "track": "construction",
+   "why": [
+    "civil engineer"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-12-19",
+   "stale": false
+  },
+  {
+   "title": "Advisor, Marine Pollution Monitoring",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/Advisor-Marine-Pollution-Monitoring/5296",
+   "source": "UNOPS",
+   "score": 30,
+   "track": "project_management",
+   "why": [
+    "monitoring"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-12-24",
+   "stale": false
+  },
+  {
+   "title": "Monitoring, Evaluation and Learning Officer",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/Monitoring-Evaluation-and-Learning-Officer/5209",
+   "source": "UNOPS",
+   "score": 30,
+   "track": "project_management",
+   "why": [
+    "monitoring"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-12-25",
+   "stale": false
+  },
+  {
+   "title": "Project Management Office (PMO) Analyst",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/Project-Management-Office-PMO-Analyst/5485",
+   "source": "UNOPS",
+   "score": 30,
+   "track": "project_management",
+   "why": [
+    "project management"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "",
+   "first_seen": "2026-12-27",
    "stale": false
   },
   {
@@ -5552,6 +5572,24 @@
    "stale": false
   },
   {
+   "title": "Logistics And Administrative Assistant at Procurement and Logistics Department- For Internal Candidates Only",
+   "link": "https://careers.un.org/jobSearchDescription/290948?language=en",
+   "source": "UN Careers",
+   "score": 50,
+   "track": "procurement_contracts",
+   "why": [
+    "works",
+    "procurement",
+    "supply"
+   ],
+   "deadline": "2027-01-09",
+   "status": "INELIGIBLE",
+   "reason": "internal candidates only",
+   "snippet": "Level : Job ID : 290948 Job Network : Logistics, Transportation and Supply Chain Job Family : Procurement Department/Office : United Nations Relief and Works Agency (UNRWA) Duty Station : AMMAN Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings - Fixed Term Limited Poste",
+   "first_seen": "2026-12-27",
+   "stale": false
+  },
+  {
    "title": "Chief WASH (Climate and Environmental Sustainability), NO-4, FT, #00137749, Kathmandu, Nepal, Asia and Pacific Region (APR)",
    "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597732",
    "source": "UNICEF",
@@ -6101,6 +6139,22 @@
    "stale": false
   },
   {
+   "title": "Shelter Associate UNHCR - United Nations High Commissioner for Refugees Aleppo GS-6, General Service - No need for Higher Education - Locally recruited position - Administrative support",
+   "link": "https://www.impactpool.org/jobs/1254121",
+   "source": "Impactpool",
+   "score": 30,
+   "track": "construction",
+   "why": [
+    "shelter"
+   ],
+   "deadline": "",
+   "status": "INELIGIBLE",
+   "reason": "local/national post outside BiH",
+   "snippet": "",
+   "first_seen": "2026-12-27",
+   "stale": false
+  },
+  {
    "title": "Finance Assistant, (G-5), FT, Dar es Salaam, Tanzania, Eastern and Southern Africa Region (ESAR), #00139388, Open to Tanzanian Citizens or Valid Tanzanian Work Permit Holders)",
    "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597706",
    "source": "UNICEF",
@@ -6160,7 +6214,7 @@
    "status": "OK",
    "items": 1,
    "matches": 1,
-   "last_ok": "2026-12-27 05:44 UTC",
+   "last_ok": "2026-12-27 13:15 UTC",
    "detail": "https://reliefweb.int/jobs/rss.xml?search=country.exact:%22Bosnia%20and%20Herzegovina%22%20OR%20country.exact:Serbia%20OR%20country.exact:Montenegro%20OR%20country.exact:Croatia",
    "manual": "https://reliefweb.int/jobs?search=country.exact:%22Bosnia%20and%20Herzegovina%22"
   },
@@ -6168,55 +6222,55 @@
    "status": "OK",
    "items": 20,
    "matches": 15,
-   "last_ok": "2026-12-27 05:44 UTC",
+   "last_ok": "2026-12-27 13:15 UTC",
    "detail": "https://reliefweb.int/jobs/rss.xml?search=construction%20OR%20engineer%20OR%20infrastructure%20OR%20rehabilitation%20OR%20shelter",
    "manual": "https://reliefweb.int/jobs"
-  },
-  "UNOPS": {
-   "status": "OK",
-   "items": 20,
-   "matches": 5,
-   "last_ok": "2026-12-27 05:44 UTC",
-   "detail": "https://careers.unops.org/careersmarketplace/SearchJobs/feed/?listFilterMode=1&jobRecordsPerPage=200",
-   "manual": "https://careers.unops.org/"
   },
   "Impactpool": {
    "status": "OK",
    "items": 40,
    "matches": 26,
-   "last_ok": "2026-12-27 05:44 UTC",
+   "last_ok": "2026-12-27 13:15 UTC",
    "detail": "https://www.impactpool.org/search?q=construction",
    "manual": "https://www.impactpool.org/search?q=construction%20engineer"
-  },
-  "UN Careers": {
-   "status": "OK",
-   "items": 467,
-   "matches": 32,
-   "last_ok": "2026-12-27 05:44 UTC",
-   "detail": "https://careers.un.org/jobfeed",
-   "manual": "https://careers.un.org/jobopenings?language=en"
   },
   "UNICEF": {
    "status": "OK",
    "items": 208,
    "matches": 158,
-   "last_ok": "2026-12-27 05:44 UTC",
+   "last_ok": "2026-12-27 13:15 UTC",
    "detail": "https://careers.pageuppeople.com/671/cw/en/rss",
    "manual": "https://jobs.unicef.org/en-us/listing/"
+  },
+  "UNOPS": {
+   "status": "OK",
+   "items": 20,
+   "matches": 5,
+   "last_ok": "2026-12-27 13:15 UTC",
+   "detail": "https://careers.unops.org/careersmarketplace/SearchJobs/feed/?listFilterMode=1&jobRecordsPerPage=200",
+   "manual": "https://careers.unops.org/"
+  },
+  "UN Careers": {
+   "status": "OK",
+   "items": 469,
+   "matches": 33,
+   "last_ok": "2026-12-27 13:15 UTC",
+   "detail": "https://careers.un.org/jobfeed",
+   "manual": "https://careers.un.org/jobopenings?language=en"
   },
   "Save the Children": {
    "status": "OK",
    "items": 96,
-   "matches": 19,
-   "last_ok": "2026-12-27 05:44 UTC",
+   "matches": 20,
+   "last_ok": "2026-12-27 13:15 UTC",
    "detail": "hcri.fa.em2.oraclecloud.com",
    "manual": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs"
   },
   "IOM": {
    "status": "OK",
-   "items": 179,
-   "matches": 36,
-   "last_ok": "2026-12-27 05:44 UTC",
+   "items": 181,
+   "matches": 37,
+   "last_ok": "2026-12-27 13:15 UTC",
    "detail": "fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com",
    "manual": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs"
   },
@@ -6224,7 +6278,7 @@
    "status": "OK",
    "items": 120,
    "matches": 19,
-   "last_ok": "2026-12-27 05:44 UTC",
+   "last_ok": "2026-12-27 13:15 UTC",
    "detail": "estm.fa.em2.oraclecloud.com",
    "manual": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs"
   }
